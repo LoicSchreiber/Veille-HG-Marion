@@ -6,7 +6,39 @@
     <atom:link href="https://loicschreiber.github.io/veille/veille.xml" rel="self" type="application/rss+xml"/>
     <description>Flux agrégé de 6 sources de veille.</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 27 Nov 2026 18:39:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 17:20:00 +0000</lastBuildDate>
+    <item>
+      <title>Faut-il renoncer à l’IA pour être un « bon élève » ?</title>
+      <link>https://theconversation.com/faut-il-renoncer-a-lia-pour-etre-un-bon-eleve-295584</link>
+      <description>[The Conversation FR - Éducation] Dès la classe de cinquième, plus de la moitié des élèves auraient déjà utilisé l’IA pour leurs devoirs. Mais certains y sont réfractaires. Est-ce pour autant la garantie d’un meilleur apprentissage&amp;nbsp;?</description>
+      <category>The Conversation FR - Éducation</category>
+      <guid isPermaLink="false">6c783e2483c6cd8074d109bd97f98b02abbcb6dc</guid>
+      <pubDate>Sat, 28 Nov 2026 07:42:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Le renforcement d’une base industrielle de technologie de défense européenne : l’angle mort des structures de financement</title>
+      <link>https://theconversation.com/le-renforcement-dune-base-industrielle-de-technologie-de-defense-europeenne-langle-mort-des-structures-de-financement-294200</link>
+      <description>[The Conversation FR - International] Pour retrouver une base industrielle de technologie de défense, il faut structurer un système de financement. C’est au moins aussi important que les enjeux de gouvernance des projets industriels.</description>
+      <category>The Conversation FR - International</category>
+      <guid isPermaLink="false">f60dca02cf6de02827c5d2af03bcb47638c6bbd3</guid>
+      <pubDate>Sat, 28 Nov 2026 07:39:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Que pense vraiment Vox ?</title>
+      <link>https://legrandcontinent.eu/fr/2026/11/28/que-pense-vraiment-vox/</link>
+      <description>[Le Grand Continent] Nous avons rencontré l’intellectuel organique de l’extrême droite espagnole L’article Que pense vraiment Vox&amp;#160;? est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">f92c77ebf72a0b79f3f129660a7293670377915e</guid>
+      <pubDate>Sat, 28 Nov 2026 05:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Conquérir par le bas : à Taïwan, la Chine plane sur les élections locales</title>
+      <link>https://legrandcontinent.eu/fr/2026/11/28/conquerir-par-le-bas-a-taiwan-la-chine-plane-sur-les-elections-locales/</link>
+      <description>[Le Grand Continent] Les résultats du scrutin pourraient avoir une influence considérable sur l'élection présidentielle de 2028 L’article Conquérir par le bas&amp;#160;: à Taïwan, la Chine plane sur les élections locales est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">717f4e7018c0d14cc5d2d4d93ea20617628b3589</guid>
+      <pubDate>Sat, 28 Nov 2026 03:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Adam Smith, 250 ans après « la Richesse des nations » : ce que la main invisible a fini par nous faire oublier</title>
       <link>https://theconversation.com/adam-smith-250-ans-apres-la-richesse-des-nations-ce-que-la-main-invisible-a-fini-par-nous-faire-oublier-296719</link>
@@ -1574,38 +1606,6 @@
       <category>Le Grand Continent</category>
       <guid isPermaLink="false">39c2a0526bbbe9afa7c9b7ffd9cd99e2e5219bce</guid>
       <pubDate>Wed, 04 Nov 2026 06:29:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Le rapport qui a préparé la victoire démocrate aux élections de mi-mandat</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/04/le-rapport-qui-a-prepare-la-victoire-democrate-aux-midterms/</link>
-      <description>[Le Grand Continent] Deciding to Win , la doctrine d’une reconquête L’article Le rapport qui a préparé la victoire démocrate aux élections de mi-mandat est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">f2fa7e6363a97cbb8980f2deb3ab48329ce8582b</guid>
-      <pubDate>Wed, 04 Nov 2026 05:32:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Midterms : quelles sont les courses qui annonceront une vague démocrate ?</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/03/midterms-quelles-sont-les-courses-qui-annonceront-une-vague-democrate/</link>
-      <description>[Le Grand Continent] Un guide pratique pour suivre la nuit électorale aux États-Unis L’article Midterms&amp;#160;: quelles sont les courses qui annonceront une vague démocrate&amp;#160;? est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">477b33dceac560cee1b4c617a61ce6c51310f357</guid>
-      <pubDate>Tue, 03 Nov 2026 18:33:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>La France a besoin d’une révolution bureaucratique. L’IA pourrait la rendre possible</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/03/la-france-a-besoin-dune-revolution-bureaucratique-lia-pourrait-la-rendre-possible/</link>
-      <description>[Le Grand Continent] «&amp;#160;À trop redouter Orwell, on se résigne à Kafka&amp;#160;» L’article La France a besoin d’une révolution bureaucratique. L’IA pourrait la rendre possible est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">068af5f4503ed28feaeed56db602f46122cd50e0</guid>
-      <pubDate>Tue, 03 Nov 2026 17:45:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Il y a 70 ans, le fiasco franco-britannique de Suez : une leçon pour Washington face à l’Iran</title>
-      <link>https://theconversation.com/il-y-a-70-ans-le-fiasco-franco-britannique-de-suez-une-lecon-pour-washington-face-a-liran-295809</link>
-      <description>[The Conversation FR - Histoire] Il y a soixante-dix ans, Français et Britanniques débarquaient à Port-Saïd. Alors que Washington vient de frapper l’île iranienne de Qeshm, la crise de Suez rappelle que la puissance militaire bute sur les limites économiques.</description>
-      <category>The Conversation FR - Histoire</category>
-      <guid isPermaLink="false">66b98d2b009e946f0176b63e04eed9cbf3ec14d4</guid>
-      <pubDate>Tue, 03 Nov 2026 15:28:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
