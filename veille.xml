@@ -6,7 +6,31 @@
     <atom:link href="https://loicschreiber.github.io/veille/veille.xml" rel="self" type="application/rss+xml"/>
     <description>Flux agrégé de 6 sources de veille.</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 28 Nov 2026 17:20:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 17:24:00 +0000</lastBuildDate>
+    <item>
+      <title>L’OTAN face à la multiplication des violations de son espace aérien par la Russie</title>
+      <link>https://theconversation.com/lotan-face-a-la-multiplication-des-violations-de-son-espace-aerien-par-la-russie-297797</link>
+      <description>[The Conversation FR - International] Depuis 2022, les incursions russes se multiplient dans l’espace aérien de l’OTAN. Une stratégie de pression diffuse qui teste la détermination de l’Alliance.</description>
+      <category>The Conversation FR - International</category>
+      <guid isPermaLink="false">60f69eb3e66d808be38a587f481062da4085ed1f</guid>
+      <pubDate>Sat, 28 Nov 2026 22:18:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>La province qui gouverne la Chine</title>
+      <link>https://legrandcontinent.eu/fr/2026/11/29/la-province-qui-gouverne-la-chine/</link>
+      <description>[Le Grand Continent] Du fleuve Jaune au Bureau politique, le Shandong garde les clefs de l'art de gouverner chinois L’article La province qui gouverne la Chine est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">e31b760b6f7ed395cdcaf0e198e6ef0439df2af7</guid>
+      <pubDate>Sun, 29 Nov 2026 13:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>L’Espagne de Sanchez va-t-elle basculer à droite ?</title>
+      <link>https://legrandcontinent.eu/fr/2026/11/28/pourquoi-lespagne-pourrait-basculer-a-droite/</link>
+      <description>[Le Grand Continent] Tout comprendre sur l’élection espagnole de dimanche L’article L’Espagne de Sanchez va-t-elle basculer à droite&amp;#160;? est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">ae2ace25de5421999247797bc179806db5c6df5c</guid>
+      <pubDate>Sat, 28 Nov 2026 17:49:00 +0000</pubDate>
+    </item>
     <item>
       <title>Faut-il renoncer à l’IA pour être un « bon élève » ?</title>
       <link>https://theconversation.com/faut-il-renoncer-a-lia-pour-etre-un-bon-eleve-295584</link>
@@ -1582,30 +1606,6 @@
       <category>Le Grand Continent</category>
       <guid isPermaLink="false">9fda269ebf36742989719cbbc4c44db5b3f52490</guid>
       <pubDate>Wed, 04 Nov 2026 12:06:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Au Texas, les PAC ont dépensé dix fois plus par voix pour Paxton que pour Talarico</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/04/au-texas-les-pac-ont-depense-dix-fois-plus-par-voix-pour-paxton-que-pour-talarico/</link>
-      <description>[Le Grand Continent] Les PAC soutenant Paxton ont déversé l’équivalent d’environ 60 dollars pour chaque voix obtenue L’article Au Texas, les PAC ont dépensé dix fois plus par voix pour Paxton que pour Talarico est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">b39922b1994a0ffc58eccef6565a514585a89b4a</guid>
-      <pubDate>Wed, 04 Nov 2026 08:31:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Midterms : près de 99 % des comtés et circonscriptions ont glissé vers les démocrates</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/04/midterms-pres-de-99-des-comtes-et-circonscriptions-ont-glisse-vers-les-democrates/</link>
-      <description>[Le Grand Continent] Les démocrates ont fait mieux que Harris dans la quasi-totalité du pays L’article Midterms&amp;#160;: près de 99&amp;#160;% des comtés et circonscriptions ont glissé vers les démocrates est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">8d3eae18ed487563826ce5bf3c39ae68eaa3a68b</guid>
-      <pubDate>Wed, 04 Nov 2026 07:09:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Que retenir de la nuit électorale américaine ?</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/04/5-points-sur-les-resultats-des-elections-de-mi-mandat/</link>
-      <description>[Le Grand Continent] 5 points sur les résultats des élections de mi-mandat L’article Que retenir de la nuit électorale américaine&amp;#160;? est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">39c2a0526bbbe9afa7c9b7ffd9cd99e2e5219bce</guid>
-      <pubDate>Wed, 04 Nov 2026 06:29:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
