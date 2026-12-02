@@ -6,7 +6,223 @@
     <atom:link href="https://loicschreiber.github.io/veille/veille.xml" rel="self" type="application/rss+xml"/>
     <description>Flux agrégé de 6 sources de veille.</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 30 Nov 2026 21:55:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:29:00 +0000</lastBuildDate>
+    <item>
+      <title>Comment l’Allemagne a basculé dans la dictature : l’année 1933 disséquée par l’historien Johann Chapoutot</title>
+      <link>https://theconversation.com/comment-lallemagne-a-bascule-dans-la-dictature-lannee-1933-dissequee-par-lhistorien-johann-chapoutot-294104</link>
+      <description>[The Conversation FR - Histoire] L’historien Johann Chapoutot analyse l’année&amp;nbsp;1933, lorsque la démocratie allemande bascule dans la dictature en quelques mois. Des comparaisons sont-elles pertinentes avec notre époque&amp;nbsp;?</description>
+      <category>The Conversation FR - Histoire</category>
+      <guid isPermaLink="false">24e8bd90a81b12b63781a94f7e1b398a0b6c04d7</guid>
+      <pubDate>Tue, 01 Dec 2026 14:50:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Quiz Histoire - Pain, fromage et sauce de poisson : que savez-vous du régime méditerranéen antique ?</title>
+      <link>https://theconversation.com/quiz-histoire-pain-fromage-et-sauce-de-poisson-que-savez-vous-du-regime-mediterraneen-antique-298022</link>
+      <description>[The Conversation FR - Histoire] Quiz - Derrière l’image moderne de l’huile d’olive et du poisson grillé, l’assiette des Grecs et des Romains reposait d’abord sur des montagnes de pain et de céréales.</description>
+      <category>The Conversation FR - Histoire</category>
+      <guid isPermaLink="false">92b49164db4e7705d1f09a8ef99e8c3f0d671280</guid>
+      <pubDate>Tue, 01 Dec 2026 09:51:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Régime méditerranéen : les Anciens vivaient surtout de pain, pas d’huile d’olive</title>
+      <link>https://theconversation.com/regime-mediterraneen-les-anciens-vivaient-surtout-de-pain-pas-dhuile-dolive-297926</link>
+      <description>[The Conversation FR - Histoire] Dans l’Antiquité méditerranéenne, le pain fournissait l’essentiel des calories. Le régime méditerranéen contemporain, qui met en avant l’huile d’olive et le poisson grillé, est une reconstruction sélective.</description>
+      <category>The Conversation FR - Histoire</category>
+      <guid isPermaLink="false">a529962534101909326724262178e88e8459c4f6</guid>
+      <pubDate>Tue, 01 Dec 2026 09:41:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Filles littéraires, garçons scientifiques : Ces stéréotypes génèrent-ils des discriminations dans les évaluations ?</title>
+      <link>https://theconversation.com/filles-litteraires-garcons-scientifiques-ces-stereotypes-generent-ils-des-discriminations-dans-les-evaluations-297556</link>
+      <description>[The Conversation FR - Éducation] Les stéréotypes de genre sont répandus dans la communauté éducative. Mais conduisent-ils à des discriminations dans l’évaluation des élèves&amp;nbsp;?</description>
+      <category>The Conversation FR - Éducation</category>
+      <guid isPermaLink="false">93b05d11ad60f6259159b20500501820a2d6898c</guid>
+      <pubDate>Tue, 01 Dec 2026 14:49:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ce que le virage politique espagnol signifie pour Vox… et pour l’ensemble de l’extrême droite européenne</title>
+      <link>https://theconversation.com/ce-que-le-virage-politique-espagnol-signifie-pour-vox-et-pour-lensemble-de-lextreme-droite-europeenne-298015</link>
+      <description>[The Conversation FR - International] Le PP, parti de droite traditionnelle, l’a emporté, mais Vox (extrême droite) s’impose comme un partenaire incontournable.</description>
+      <category>The Conversation FR - International</category>
+      <guid isPermaLink="false">6fa254a543bd58cf457b85eef660130df1e5c6e1</guid>
+      <pubDate>Tue, 01 Dec 2026 14:49:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>La Terre vient de battre un inquiétant record de température</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/02/la-terre-vient-de-battre-un-inquietant-record-de-temperature/</link>
+      <description>[Le Grand Continent] Du 19 au 29 novembre, la température mondiale s'est située à plus de 2 °C au-dessus du niveau préindustriel L’article La Terre vient de battre un inquiétant record de température est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">f12bc59e94186119a26a0483c5025b14d4b5520d</guid>
+      <pubDate>Wed, 02 Dec 2026 05:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Le populisme IA et la spirale hyperautoritaire</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/02/le-populisme-ia-et-la-spirale-hyperautoritaire/</link>
+      <description>[Le Grand Continent] La colère contre l’intelligence artificielle pourrait porter au pouvoir ceux qui en feraient l’instrument de domination absolue L’article Le populisme IA et la spirale hyperautoritaire est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">0e91931565e7cd0dbf7bbf3ef4df25e1ccc7c04c</guid>
+      <pubDate>Wed, 02 Dec 2026 05:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Anthropic a-t-il déchiffré la cryptographie post-quantique ?</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/01/anthropic-a-t-il-dechiffre-la-cryptographie-post-quantique/</link>
+      <description>[Le Grand Continent] Les dernières découvertes du laboratoire pourraient fragiliser les fondations des standards ML-KEM et ML-DSA L’article Anthropic a-t-il déchiffré la cryptographie post-quantique&amp;#160;? est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">d94ab288dad4267eed7f97c842577c3ac240ac0a</guid>
+      <pubDate>Tue, 01 Dec 2026 18:46:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>La géopolitique s’est imposée comme la principale préoccupation commune aux Européens</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/01/la-geopolitique-sest-imposee-comme-la-principale-preoccupation-commune-aux-europeens/</link>
+      <description>[Le Grand Continent] Après l'économie et l'immigration, les guerres et la situation internationale dominent désormais les inquiétudes dans l'Union L’article La géopolitique s’est imposée comme la principale préoccupation commune aux Européens est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">eef5d92c8942485fc9046a16a1e0b6f0f0437a1c</guid>
+      <pubDate>Tue, 01 Dec 2026 16:01:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Lavrov veut retourner l’Europe contre elle-même</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/01/lavrov-veut-retourner-leurope-contre-elle-meme/</link>
+      <description>[Le Grand Continent] Le ministre ministre russe des Affaires étrangères vient de livrer un bréviaire aux poutinistes en Europe L’article Lavrov veut retourner l’Europe contre elle-même est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">5a3f960023e4d4ca9d9db4475ed11c8d3bc6aff6</guid>
+      <pubDate>Tue, 01 Dec 2026 14:42:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Après plusieurs attaques attribuées à Moscou, l’Estonie ferme sa frontière avec la Russie</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/01/apres-plusieurs-attaques-attribuees-a-moscou-lestonie-ferme-sa-frontiere-avec-la-russie/</link>
+      <description>[Le Grand Continent] Narva était l'un des derniers points de passage entre l'Union et la Russie L’article Après plusieurs attaques attribuées à Moscou, l’Estonie ferme sa frontière avec la Russie est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">b7db3ad48cca2db7703d598481be8b7a6118305a</guid>
+      <pubDate>Tue, 01 Dec 2026 05:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>La fin de l’Occident est une chance pour l’Europe</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/01/la-fin-de-loccident-est-une-chance-pour-leurope/</link>
+      <description>[Le Grand Continent] Pour renouer avec la puissance, il faut méditer une grande leçon chinoise L’article La fin de l’Occident est une chance pour l’Europe est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">4ac7e9005b9dc4fac3a4e90cf6773e36af1172f9</guid>
+      <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Échec de la COP31 : un obstacle dans la lutte contre le changement climatique</title>
+      <link>https://geoconfluences.ens-lyon.fr/actualites/veille/breves/echec-de-la-cop-31-un-obstacle-dans-la-lutte-contre-le-changement-climatique</link>
+      <description>[OpenEdition - Géoconfluences] Après la COP30 organisée en 2025 à Belém (Brésil), la COP31, qui s’est tenue du 9 au 22 novembre à Antalya (Turquie), s’est clôturée sur un échec, en l’absence d’accord sur une déclaration finale commune malgré une prolongation de 48 heures. Ce bilan révèle les divergences de vue entre les différents États, et met en cause les futures négociations alors que les effets du changement climatique s’accélèrent et que les politiques mises en œuvre demeurent insuffisantes à le contenir.</description>
+      <category>OpenEdition - Géoconfluences</category>
+      <guid isPermaLink="false">a9251a5e1f018688a2e219a2e9368b6771cab5a0</guid>
+      <pubDate>Mon, 30 Nov 2026 10:45:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Oslo et Bergen en Norvège : du &quot;fjord port&quot; à la &quot;fjord city&quot;</title>
+      <link>https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/oceans-et-mondialisation/articles-scientifiques/oslo-et-bergen-en-norvege-du-fjord-port-a-la-fjord-city</link>
+      <description>[OpenEdition - Géoconfluences] Les fronts d’eau portuaires ont récemment évolué au gré des réaménagements urbains, un peu partout dans le Monde. Les fonctions maritimes d’Oslo et Bergen sont anciennes et variées (port de commerce, flotte marchande, industrie navale, services spécialisés). Elles se sont profondément transformées depuis les années 1980–90, grâce aux revenus tirés de l’extraction des énergies carbonées offshore. Il en résulte des adaptations spectaculaires, souvent citées en exemple dans les projets d’aménagemen</description>
+      <category>OpenEdition - Géoconfluences</category>
+      <guid isPermaLink="false">0a6f3e748e3155360336f1525f349be0da0c1bb5</guid>
+      <pubDate>Mon, 30 Nov 2026 09:10:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Formule 1, métropoles et mondialisation</title>
+      <link>https://geoconfluences.ens-lyon.fr/informations-scientifiques/articles/formule-1-metropoles-et-mondialisation</link>
+      <description>[OpenEdition - Géoconfluences] La Formule 1 illustre la mondialisation libérale : spectacle financiarisé, starisation des pilotes et marketing numérique. Les courses migrent vers l'Asie, le golfe Persique et les États-Unis, où métropoles et pétrodollars achètent prestige et soft power, tandis que l’Europe décroche, tout en conservant l’avantage de ses systèmes productifs de haute technologie. La F1 concentre les contradictions du monde : enclaves réservées aux riches, complaisance envers les dictatures, domination masculine p</description>
+      <category>OpenEdition - Géoconfluences</category>
+      <guid isPermaLink="false">a11c4bb3ddf81743c8dc56ffece35d50f67cebdb</guid>
+      <pubDate>Thu, 26 Nov 2026 09:55:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Penser la ville depuis les marges : justice spatiale et &quot;urbanisme de reconnaissance&quot; au Cameroun et au Sénégal</title>
+      <link>https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/de-villes-en-metropoles/articles-scientifiques/penser-la-ville-depuis-les-marges-justice-spatiale-et-urbanisme-de-reconnaissance-au-cameroun-et-au-senegal</link>
+      <description>[OpenEdition - Géoconfluences] Dans de nombreuses villes africaines, un profond décalage sépare la ville planifiée, héritée de l'urbanisme moderniste, de la ville vécue. À partir des cas de Douala et Dakar, cet article souligne les impasses de ces modèles, qui ignorent l'habitat informel et les pratiques habitantes, générant des inégalités de reconnaissance et de justice spatiale. Il propose la notion d'&quot;urbanisme de reconnaissance&quot;, à la fois nécessité politique et outil d'analyse géographique, pour valoriser les savoirs loc</description>
+      <category>OpenEdition - Géoconfluences</category>
+      <guid isPermaLink="false">a1e1e869ae075d60ab309258b0f2f62b518f1f56</guid>
+      <pubDate>Wed, 25 Nov 2026 09:05:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Le Futuroscope, un espace productif de l’innovation technologique</title>
+      <link>https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/la-france-des-territoires-en-mutation/articles-scientifiques/le-futuroscope-un-espace-productif-de-l-innovation-technologique</link>
+      <description>[OpenEdition - Géoconfluences] Au nord de Poitiers, la création du Futuroscope dans les années 1980 est la conjonction d’une impulsion locale forte et des ambitions de l’État aménageur. Depuis, si le parc d’attractions a connu une fréquentation en montagnes russes, il a cristallisé un pôle technologique autour de la découverte scientifique et des technologies de l’information. Le technopôle du Futuroscope est aujourd’hui un espace productif important à l’échelle du grand Ouest français.</description>
+      <category>OpenEdition - Géoconfluences</category>
+      <guid isPermaLink="false">e0eba208a13c813e3414be2c511618cf8470d7f9</guid>
+      <pubDate>Mon, 23 Nov 2026 09:55:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Océans et mondialisation : introduction du dossier</title>
+      <link>https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/oceans-et-mondialisation/introduction</link>
+      <description>[OpenEdition - Géoconfluences] Page d'introduction au dossier &quot;Océans et mondialisation&quot;, un dossier ouvert en 2013 et régulièrement alimenté depuis.</description>
+      <category>OpenEdition - Géoconfluences</category>
+      <guid isPermaLink="false">48d36fd6549eb0064f9f4f4c5727f4e1a9ec4585</guid>
+      <pubDate>Fri, 20 Nov 2026 10:20:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Le XXe sommet de la Francophonie au Cambodge, l’occasion d’une réinvention de la francophonie ?</title>
+      <link>https://geoconfluences.ens-lyon.fr/actualites/veille/breves/le-20e-sommet-de-la-francophonie-au-cambodge</link>
+      <description>[OpenEdition - Géoconfluences] Le XXe sommet de la Francophonie s'est tenu à Phnom Penh, 30 ans après la création de l'OIF au Vietnam. Malgré ses quelque 400 millions de locuteurs, l'institution est fragilisée : concurrence de l'anglais et du chinois, accusations d'hégémonie française, départs africains et tensions géopolitiques internes. Pour rester attractive, elle doit respecter les souverainetés, ancrer le français dans le quotidien et l'économie numérique, et promouvoir une francophonie plurielle et multilatérale.</description>
+      <category>OpenEdition - Géoconfluences</category>
+      <guid isPermaLink="false">2169149c9c38bddb81b29d7abe796f13de4498a6</guid>
+      <pubDate>Fri, 20 Nov 2026 10:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Les espaces du tourisme et des loisirs : ressources sur Géoconfluences</title>
+      <link>https://geoconfluences.ens-lyon.fr/programmes/concours/anciens-prog-concours/ressources-tourisme-et-loisirs</link>
+      <description>[OpenEdition - Géoconfluences] Les ressources pour traiter la question &quot;Les espaces du tourisme et des loisirs&quot;.</description>
+      <category>OpenEdition - Géoconfluences</category>
+      <guid isPermaLink="false">62d87d7dea94771b2f115f2736807d226e4e7d40</guid>
+      <pubDate>Thu, 19 Nov 2026 10:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Floribec, une petite communauté touristique québécoise en Floride en déclin</title>
+      <link>https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/les-nouvelles-dynamiques-du-tourisme-dans-le-monde/etudes-de-cas/floribec</link>
+      <description>[OpenEdition - Géoconfluences] Depuis sa réélection, Donald Trump a multiplié les provocations à l’égard de son voisin et allié le Canada. Guerre douanière et visées impérialistes sont vécues comme des insultes, à laquelle les Canadiens répliquent par la fermeté et une riposte douanière proportionnée. Les Canadiens, eux, commencent à boycotter les États-Unis comme destination touristique. Cette étude de cas s’intéresse particulièrement à la communauté ethnotouristique des Québécois du Grand Miami, surnommée Floribec. Son décl</description>
+      <category>OpenEdition - Géoconfluences</category>
+      <guid isPermaLink="false">dae83df604636187a747a0e3f7b7a035e1eee8e4</guid>
+      <pubDate>Thu, 19 Nov 2026 09:10:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Les enjeux du paysage : cadre de vie, environnement et patrimoine »</title>
+      <link>https://geoconfluences.ens-lyon.fr/actualites/ageoda/les-enjeux-du-paysage-cadre-de-vie-environnement-et-patrimoine-2</link>
+      <description>[OpenEdition - Géoconfluences] Café géo</description>
+      <category>OpenEdition - Géoconfluences</category>
+      <guid isPermaLink="false">30808a67581cbf220f86bbdaa6fed8c07b8e6518</guid>
+      <pubDate>Thu, 19 Nov 2026 08:06:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Festival international de géographie 2027 — 38e édition</title>
+      <link>https://geoconfluences.ens-lyon.fr/actualites/ageoda/festival-international-de-geographie-2027-2014-38e-edition</link>
+      <description>[OpenEdition - Géoconfluences] Festival</description>
+      <category>OpenEdition - Géoconfluences</category>
+      <guid isPermaLink="false">f972cb26b489ee0b14e740d39299d7ce49611ccf</guid>
+      <pubDate>Thu, 19 Nov 2026 08:01:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Le Printemps des cartes</title>
+      <link>https://geoconfluences.ens-lyon.fr/actualites/ageoda/le-printemps-des-cartes</link>
+      <description>[OpenEdition - Géoconfluences] Festival</description>
+      <category>OpenEdition - Géoconfluences</category>
+      <guid isPermaLink="false">4048f3642546b030ea46e2e34b5e5088a01eca25</guid>
+      <pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Nuit de la géographie</title>
+      <link>https://geoconfluences.ens-lyon.fr/actualites/ageoda/nuit-de-la-geographie-1</link>
+      <description>[OpenEdition - Géoconfluences] Évènement</description>
+      <category>OpenEdition - Géoconfluences</category>
+      <guid isPermaLink="false">eec4299a19ab516c7af6a8f849da6214a60bf1b0</guid>
+      <pubDate>Thu, 19 Nov 2026 07:54:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Études de cas</title>
+      <link>https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/les-nouvelles-dynamiques-du-tourisme-dans-le-monde/etudes-de-cas</link>
+      <description>[OpenEdition - Géoconfluences]</description>
+      <category>OpenEdition - Géoconfluences</category>
+      <guid isPermaLink="false">3ad3b4d2a2aa24d25c2fdda13d301a864b42fba1</guid>
+      <pubDate>Wed, 18 Nov 2026 13:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Le différend frontalier entre Canada et France au large de Saint-Pierre-et-Miquelon</title>
+      <link>https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/la-frontiere-discontinuites-et-dynamiques/articles-scientifiques/le-differend-frontalier-entre-canada-et-france-saint-pierre-et-miquelon</link>
+      <description>[OpenEdition - Géoconfluences] Saint-Pierre-et-Miquelon, seule collectivité française d'Amérique du Nord, a longtemps tiré l'essentiel de ses revenus de la pêche. Après la découverte d'hydrocarbures au large de Terre-Neuve, la perspective d'une économie extractive a pu être envisagée. Elle se heurterait aux engagements climatiques de la France et à un autre obstacle : la négociation des limites maritimes entre le Canada et la France fait l'objet d'un différend frontalier qui n'est pas réglé à ce jour.</description>
+      <category>OpenEdition - Géoconfluences</category>
+      <guid isPermaLink="false">fb0c83d1cf06c5b4f0e78abd2d094b311bfe8c86</guid>
+      <pubDate>Wed, 18 Nov 2026 08:15:00 +0000</pubDate>
+    </item>
     <item>
       <title>Mobilisations lycéennes : comment l’IA peut nous aider à archiver et à classer les pancartes des manifestants</title>
       <link>https://theconversation.com/mobilisations-lyceennes-comment-lia-peut-nous-aider-a-archiver-et-a-classer-les-pancartes-des-manifestants-296073</link>
@@ -1390,222 +1606,6 @@
       <category>Le Grand Continent</category>
       <guid isPermaLink="false">433503b15b09c315f0e766b0ad984a4f90c884fd</guid>
       <pubDate>Sun, 08 Nov 2026 05:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pauline Vilain-Carlotti – L’épreuve du feu. Habiter autrement la Terre.</title>
-      <link>https://www.aphg.fr/pauline-vilain-carlotti-lepreuve-du-feu-habiter-autrement-la-terre/</link>
-      <description>[APHG] Vous pourrez retrouver toutes les informations relatives au Prix du Livre de Géographie des lycéens et des étudiants en cliquant sur ce lien. Ce café &amp;#8211; modèle hybride entre la visioconférence en public et l’entretien &amp;#8211; est à retrouver en version audio avec diaporama intégré pour protéger le droit à l’image des participants. &amp;#160; &amp;#60;div [&amp;#8230;] L’article Pauline Vilain-Carlotti &amp;#8211; L&amp;rsquo;épreuve du feu. Habiter autrement la Terre. est apparu en premier sur APHG .</description>
-      <category>APHG</category>
-      <guid isPermaLink="false">86ba66fa532e5adeac061695b0dbc34fa0251c64</guid>
-      <pubDate>Sat, 07 Nov 2026 22:25:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Lionel Laslaz – Les conflits environnementaux: approches polémogéographiques – 2026</title>
-      <link>https://www.aphg.fr/lionel-laslaz-les-conflits-environnementaux-approches-polemogeographiques-2026/</link>
-      <description>[APHG] Ce café &amp;#8211; modèle hybride entre la visioconférence en public et l’entretien &amp;#8211; est à retrouver en accès réservé aux adhérents et en version audio avec diaporama intégré pour protéger le droit à l’image des participants. &amp;#160; &amp;#60;div style= »padding:56.25% 0 0 0;position:relative; »&amp;#62;&amp;#60;iframe src= »https://player.vimeo.com/video/1244736375?badge=0&amp;#38;amp;autopause=0&amp;#38;amp;player_id=0&amp;#38;amp;app_id=58479&amp;#8243; frameborder= »0&amp;#8243; allow= »autoplay; fullscreen; picture-in-</description>
-      <category>APHG</category>
-      <guid isPermaLink="false">62de0359f3c857477f4f410ecd21d32fda3dcc6c</guid>
-      <pubDate>Sat, 07 Nov 2026 22:13:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Une analyse d’image: le Merapi sur l’île de Java</title>
-      <link>https://www.aphg.fr/une-analyse-dimage-le-merapi-sur-lile-de-java/</link>
-      <description>[APHG] &amp;#60;div style= »padding:56.3% 0 0 0;position:relative; »&amp;#62;&amp;#60;iframe src= »https://player.vimeo.com/video/1244736252?badge=0&amp;#38;amp;autopause=0&amp;#38;amp;player_id=0&amp;#38;amp;app_id=58479&amp;#8243; frameborder= »0&amp;#8243; allow= »autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share » referrerpolicy= »strict-origin-when-cross-origin » style= »position:absolute;top:0;left:0;width:100%;height:100%; » title= »FSC-E de Bélizal &amp;#8211; 1080WebShareName »&amp;#62;&amp;#60;/ifram</description>
-      <category>APHG</category>
-      <guid isPermaLink="false">6a2385b613861bd54cf92006b5ddf28199f6c0ff</guid>
-      <pubDate>Sat, 07 Nov 2026 21:58:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Risques et environnement: les incendies et les forêts</title>
-      <link>https://www.aphg.fr/risques-et-environnement-les-incendies-et-les-forets/</link>
-      <description>[APHG] &amp;#160; &amp;#160; &amp;#60;div style= »padding:56.3% 0 0 0;position:relative; »&amp;#62;&amp;#60;iframe src= »https://player.vimeo.com/video/1244736253?badge=0&amp;#38;amp;autopause=0&amp;#38;amp;player_id=0&amp;#38;amp;app_id=58479&amp;#8243; frameborder= »0&amp;#8243; allow= »autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share » referrerpolicy= »strict-origin-when-cross-origin » style= »position:absolute;top:0;left:0;width:100%;height:100%; » title= »FSC-APHG Guerin Turcq &amp;#8211; 1080WebShareNam</description>
-      <category>APHG</category>
-      <guid isPermaLink="false">1fcb8894cd30cc710c0829bbb55da26b52ec47be</guid>
-      <pubDate>Sat, 07 Nov 2026 21:58:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pierre Manenti – Le RPR. Une certaine idée de la droite</title>
-      <link>https://www.aphg.fr/pierre-manenti-le-rpr-une-certaine-idee-de-la-droite/</link>
-      <description>[APHG] Ce café &amp;#8211; modèle hybride entre la visioconférence en public et l&amp;#8217;entretien &amp;#8211; est à retrouver en accès réservé aux adhérents et en version audio pour protéger le droit à l&amp;#8217;image des participants. &amp;#160; &amp;#60;div style= »padding:56.25% 0 0 0;position:relative; »&amp;#62;&amp;#60;iframe src= »https://player.vimeo.com/video/1244736301?badge=0&amp;#38;amp;autopause=0&amp;#38;amp;player_id=0&amp;#38;amp;app_id=58479&amp;#8243; frameborder= »0&amp;#8243; allow= »autoplay; fullscreen; picture-in-picture; cl</description>
-      <category>APHG</category>
-      <guid isPermaLink="false">32a10c06d8566b38d0664f22ac673c27e219aba3</guid>
-      <pubDate>Tue, 20 Oct 2026 20:47:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Midterms 2026 : le populisme à l'épreuve de la démocratie</title>
-      <link>https://theconversation.com/midterms-2026-le-populisme-a-lepreuve-de-la-democratie-296086</link>
-      <description>[The Conversation FR - International] En infligeant un revers cinglant au camp présidentiel, les électeurs ont rappelé le pouvoir de la démocratie face au populisme.</description>
-      <category>The Conversation FR - International</category>
-      <guid isPermaLink="false">b5823ecd525184b6a27905630a9bffb7a7b37d8a</guid>
-      <pubDate>Sat, 07 Nov 2026 10:04:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>En Inde, la Gen Z des « cafards » invoque la Constitution et l’héritage d’Ambedkar</title>
-      <link>https://theconversation.com/en-inde-la-gen-z-des-cafards-invoque-la-constitution-et-lheritage-dambedkar-295692</link>
-      <description>[The Conversation FR - International] Le mouvement des « cafards » mobilise la jeunesse indienne contre le déclassement et les dérives du pouvoir, au nom de la Constitution.</description>
-      <category>The Conversation FR - International</category>
-      <guid isPermaLink="false">16d843d1afbcd63758dc4f28bf686442a797859c</guid>
-      <pubDate>Sat, 07 Nov 2026 08:15:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>L’administration Trump réactive-t-elle les réseaux complotistes du 6 janvier ?</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/07/ladministration-trump-reactive-t-elle-les-reseaux-complotistes-du-6-janvier/</link>
-      <description>[Le Grand Continent] Après la défaite, les codes de QAnon réapparaissent à la Maison-Blanche L’article L’administration Trump réactive-t-elle les réseaux complotistes du 6 janvier&amp;#160;? est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">2a0bb982882d8d4a7618b5bd812e87c2fd618f31</guid>
-      <pubDate>Sat, 07 Nov 2026 13:49:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>En vingt ans, l’Europe a gagné 140 heures de soleil par an</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/07/en-vingt-ans-leurope-a-gagne-140-heures-de-soleil-par-an/</link>
-      <description>[Le Grand Continent] Si la tendance se poursuivait, Paris pourrait approcher l'ensoleillement de Singapour d'ici 2050 L’article En vingt ans, l&amp;rsquo;Europe a gagné 140 heures de soleil par an est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">9738e17d3b2bae56b9015b4c9a80183e48dd3b9b</guid>
-      <pubDate>Sat, 07 Nov 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pour une géopolitique de la Francophonie</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/07/francophonie/</link>
-      <description>[Le Grand Continent] Dans un monde cassé, le candidat roumain à l'OIF plaide pour faire de la puissance d'une langue celle d'un espace L’article Pour une géopolitique de la Francophonie est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">3e2f8a85f49b12bcfde26ab998319577216295eb</guid>
-      <pubDate>Sat, 07 Nov 2026 05:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Stephen Miller, l’idéologue extrême de la recolonisation, prend la Maison-Blanche</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/06/stephen-miller-lideologue-extreme-de-la-recolonisation-prend-la-maison-blanche/</link>
-      <description>[Le Grand Continent] Trois jours après la défaite, Trump a fait un choix radical. Un portrait L’article Stephen Miller, l’idéologue extrême de la recolonisation, prend la Maison-Blanche est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">9d0668bb135475302f9a69be82f6cc53c5264c33</guid>
-      <pubDate>Fri, 06 Nov 2026 20:26:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Face aux frappes russes incessantes, la capitale ukrainienne peut-elle tenir ?</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/06/face-aux-frappes-russes-incessantes-la-capitale-ukrainienne-peut-elle-tenir/</link>
-      <description>[Le Grand Continent] Les frappes russes menacent l’approvisionnement de Kiev en énergie L’article Face aux frappes russes incessantes, la capitale ukrainienne peut-elle tenir&amp;#160;? est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">d256cb8b800bc5d6dcff4147574f0413c6d0f49d</guid>
-      <pubDate>Fri, 06 Nov 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Remise du Prix de thèse d’histoire de l’éducation</title>
-      <link>https://www.aphg.fr/remise-du-prix-de-these-dhistoire-de-leducation/</link>
-      <description>[APHG] Créé en 2019, le Comité d’histoire du ministère de l’Éducation nationale (CHIMEN) a pour mission de promouvoir, coordonner et valoriser les recherches historiques sur l’histoire de l’éducation, de l’enseignement et des politiques éducatives. Présidé par le recteur Jean-François Chanet, avec le Pr Antoine Prost comme président d’honneur, il réunit quatorze spécialistes de ces domaines de recherche. [&amp;#8230;] L’article Remise du Prix de thèse d’histoire de l’éducation est apparu en premier sur APH</description>
-      <category>APHG</category>
-      <guid isPermaLink="false">5df14b1a34645fad85e7378acd145393938441c7</guid>
-      <pubDate>Sat, 07 Nov 2026 10:23:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Midterms aux États-Unis : quelles conséquences pour la guerre en Ukraine ?</title>
-      <link>https://theconversation.com/midterms-aux-etats-unis-quelles-consequences-pour-la-guerre-en-ukraine-296063</link>
-      <description>[The Conversation FR - International] Aux États-Unis, le revers des républicains aux élections de mi-mandat représente pour l’Ukraine à la fois une occasion et une menace, sans garantir un changement de cap de Donald Trump.</description>
-      <category>The Conversation FR - International</category>
-      <guid isPermaLink="false">d65f2dab85e0bcb2ec54e5396e6691afa632458c</guid>
-      <pubDate>Fri, 06 Nov 2026 10:34:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>La droite française peut-elle résister à l’extrême droite ?</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/06/la-droite-francaise-peut-elle-resister-a-lextreme-droite/</link>
-      <description>[Le Grand Continent] De la Restauration à Marine Le Pen, dans son dernier ouvrage, Laurent Joly retrace une histoire qui se rappelle à nous L’article La droite française peut-elle résister à l’extrême droite&amp;#160;? est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">43af99f3f2c0ea53a12ec39779c1b09d67afd2e0</guid>
-      <pubDate>Fri, 06 Nov 2026 16:57:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>La bulle de l’IA est-elle vraiment en train d’éclater ?</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/06/la-bulle-de-lia-est-elle-vraiment-en-train-declater/</link>
-      <description>[Le Grand Continent] Les entreprises du secteur de l’IA et des centres de données n’avaient jamais perdu autant de valeur en une seule séance L’article La bulle de l’IA est-elle vraiment en train d’éclater&amp;#160;? est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">fcfa583633a7e4102049caa19ceecad06d4bc7a2</guid>
-      <pubDate>Fri, 06 Nov 2026 14:49:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Le gendre de Trump annonce une tentative de changement de régime en Europe</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/06/le-texte-du-gendre-de-trump-qui-annonce-une-tentative-de-changement-de-regime-securitaire/</link>
-      <description>[Le Grand Continent] La Maison-Blanche veut négocier une «&amp;#160;nouvelle architecture de sécurité européenne&amp;#160;» avec Poutine sans les Européens L’article Le gendre de Trump annonce une tentative de changement de régime en Europe est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">3319e67f9690300f74f36401267bd59f3770a88d</guid>
-      <pubDate>Fri, 06 Nov 2026 10:48:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pourquoi la Chine publie-t-elle 7 fois moins de séries statistiques qu’il y a dix ans ?</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/06/pourquoi-la-chine-publie-t-elle-7-fois-moins-de-series-statistiques-quil-y-a-dix-ans/</link>
-      <description>[Le Grand Continent] L’opacité croissante du régime témoigne de ses faiblesses L’article Pourquoi la Chine publie-t-elle 7 fois moins de séries statistiques qu’il y a dix ans&amp;#160;? est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">92e0b58335140e2e15fc1f99603b10f26637ed64</guid>
-      <pubDate>Fri, 06 Nov 2026 05:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pour se défendre de la Chine, Taïwan prépare la guerre des drones</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/06/de-lukraine-au-detroit-de-taiwan-comment-les-drones-inflechissent-la-strategie-de-dissuasion-de-taiwan/</link>
-      <description>[Le Grand Continent] Taipei a transformé sa doctrine militaire, en regardant vers l’Ukraine L’article Pour se défendre de la Chine, Taïwan prépare la guerre des drones est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">597cb577bf0c1efa89b316ed7f6fd61d49e0a05b</guid>
-      <pubDate>Fri, 06 Nov 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Économie de la vague démocrate aux États-Unis</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/05/les-democrates-veulent-reparer-lamerique/</link>
-      <description>[Le Grand Continent] L’économiste australien le plus écouté en Amérique tire les leçons de la défaite de Donald Trump aux midterms L’article Économie de la vague démocrate aux États-Unis est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">ad1361415d05f0d4a8a2d5bf443502e727e4ed63</guid>
-      <pubDate>Thu, 05 Nov 2026 18:33:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Téhéran peine à bloquer les exportations de pétrole du Golfe</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/05/teheran-peine-a-bloquer-les-exportations-de-petrole-du-golfe/</link>
-      <description>[Le Grand Continent] Malgré la pression exercée par les Gardiens de la révolution islamique, les flux pétroliers ont retrouvé en octobre un niveau proche de celui d’avant-guerre L’article Téhéran peine à bloquer les exportations de pétrole du Golfe est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">7fae0b1e49e6d5ec9540b3826319abf15dde8d65</guid>
-      <pubDate>Thu, 05 Nov 2026 18:05:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Midterms aux États-Unis : les démocrates peuvent-ils mettre fin à la guerre de Trump en Iran ?</title>
-      <link>https://theconversation.com/midterms-aux-etats-unis-les-democrates-peuvent-ils-mettre-fin-a-la-guerre-de-trump-en-iran-296001</link>
-      <description>[The Conversation FR - International] Aux États-Unis, la large victoire des démocrates aux élections de mi-mandat les place en meilleure position pour pousser Donald Trump à mettre fin à la guerre en Iran. Mais couper son financement pourrait se retourner contre eux.</description>
-      <category>The Conversation FR - International</category>
-      <guid isPermaLink="false">a2091dc3d7f2ce54fea69fad46167c743a5d88d2</guid>
-      <pubDate>Thu, 05 Nov 2026 13:28:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Iran, Israël, Russie : après la défaite lors des midterms, vers un changement de cap de Trump ?</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/05/iran-israel-russie-apres-la-defaite-lors-des-midterms-vers-un-changement-de-cap-de-trump/</link>
-      <description>[Le Grand Continent] Plusieurs signaux semblent le suggérer L’article Iran, Israël, Russie&amp;#160;: après la défaite lors des midterms, vers un changement de cap de Trump&amp;#160;? est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">fa60d5424af49e4bf43fcc7feb871db1352c72bd</guid>
-      <pubDate>Thu, 05 Nov 2026 14:37:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Économie russe : face aux pénuries de main-d’œuvre, le Kremlin se tourne vers les travailleurs étrangers</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/05/economie-russe-face-aux-penuries-de-main-doeuvre-le-kremlin-se-tourne-vers-les-travailleurs-etrangers/</link>
-      <description>[Le Grand Continent] La guerre accentue la crise du marché du travail L’article Économie russe&amp;#160;: face aux pénuries de main-d’œuvre, le Kremlin se tourne vers les travailleurs étrangers est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">4f572024f3f141e266a466019dd708a29c1b10f3</guid>
-      <pubDate>Thu, 05 Nov 2026 05:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Après les midterms, une fenêtre pour la relation transatlantique ?</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/05/apres-les-midterms-une-fenetre-pour-la-relation-transatlantique/</link>
-      <description>[Le Grand Continent] Les démocrates ont repris le Congrès. Qu'est-ce que cela signifie pour l'Europe&amp;#160;? L’article Après les midterms, une fenêtre pour la relation transatlantique&amp;#160;? est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">f7e2c631dec8fbc13463f47fe0cc3863ba19e3c9</guid>
-      <pubDate>Thu, 05 Nov 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Le livre de poche, un objet aussi simple que précieux</title>
-      <link>https://theconversation.com/le-livre-de-poche-un-objet-aussi-simple-que-precieux-294705</link>
-      <description>[The Conversation FR - Histoire] Un format de livre facile à transporter et à un prix raisonnable, dont le succès ne se dément pas depuis son introduction en France en 1953.</description>
-      <category>The Conversation FR - Histoire</category>
-      <guid isPermaLink="false">353f2e9708d72ed946564486cd5abf7957c10b85</guid>
-      <pubDate>Wed, 04 Nov 2026 15:45:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Qui était John Vanbrugh, le « Shakespeare de l’architecture » britannique ?</title>
-      <link>https://theconversation.com/qui-etait-john-vanbrugh-le-shakespeare-de-larchitecture-britannique-292700</link>
-      <description>[The Conversation FR - Histoire] Surnommé le «&amp;nbsp;Shakespeare de l’architecture&amp;nbsp;», John&amp;nbsp;Vanbrugh est mort il y a trois&amp;nbsp;cents&amp;nbsp;ans. Ses somptueuses demeures britanniques, aujourd’hui ouvertes au public, témoignent du génie de cet architecte.</description>
-      <category>The Conversation FR - Histoire</category>
-      <guid isPermaLink="false">ce2b4ec207131071b041cc1d3b43c385f932e65d</guid>
-      <pubDate>Wed, 04 Nov 2026 11:39:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
