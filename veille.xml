@@ -6,7 +6,87 @@
     <atom:link href="https://loicschreiber.github.io/veille/veille.xml" rel="self" type="application/rss+xml"/>
     <description>Flux agrégé de 6 sources de veille.</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 02 Dec 2026 06:29:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 10:56:00 +0000</lastBuildDate>
+    <item>
+      <title>Il y a cent ans, la mystérieuse disparition d’Agatha Christie</title>
+      <link>https://theconversation.com/il-y-a-cent-ans-la-mysterieuse-disparition-dagatha-christie-298175</link>
+      <description>[The Conversation FR - Histoire] En 1926, Agatha&amp;nbsp;Christie disparaît onze&amp;nbsp;jours. Fugue dissociative ou vengeance contre son mari infidèle&amp;nbsp;? Un&amp;nbsp;siècle plus tard, le mystère reste entier.</description>
+      <category>The Conversation FR - Histoire</category>
+      <guid isPermaLink="false">4b9d643e12e8f9725816ae72d2e624863a21f9bb</guid>
+      <pubDate>Wed, 02 Dec 2026 15:03:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Aux États-Unis, le peloton d’exécution fait son retour malgré une histoire sanglante</title>
+      <link>https://theconversation.com/aux-etats-unis-le-peloton-dexecution-fait-son-retour-malgre-une-histoire-sanglante-297910</link>
+      <description>[The Conversation FR - Histoire] Aux États-Unis, le peloton d’exécution, utilisé dès 1608 dans la colonie de Jamestown, est resté rare. Il devrait être employé de nouveau lors de l’exécution prochaine de Nidal Hasan.</description>
+      <category>The Conversation FR - Histoire</category>
+      <guid isPermaLink="false">582ba0b5d323193dacf1e7fa7a711c42126cfbf6</guid>
+      <pubDate>Wed, 02 Dec 2026 11:14:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Oscar Wilde chez les mineurs du Colorado : l’étonnante tournée d’un dandy dans le Far West en 1882</title>
+      <link>https://theconversation.com/oscar-wilde-chez-les-mineurs-du-colorado-letonnante-tournee-dun-dandy-dans-le-far-west-en-1882-297088</link>
+      <description>[The Conversation FR - Histoire] En 1882, l’auteur du «&amp;nbsp;Portrait de Dorian Gray&amp;nbsp;» a donné des conférences sur l’art jusque chez les mineurs du Colorado, qui ont fait bon accueil au dandy. Élite cultivée et classes populaires étaient peut-être moins éloignées qu’aujourd’hui.</description>
+      <category>The Conversation FR - Histoire</category>
+      <guid isPermaLink="false">dac406fb9e77f2c3478deb8a1f097b2bf4c9758e</guid>
+      <pubDate>Wed, 02 Dec 2026 11:14:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Comment les Australiens sont passés de la honte à la fierté de leurs ancêtres bagnards</title>
+      <link>https://theconversation.com/comment-les-australiens-sont-passes-de-la-honte-a-la-fierte-de-leurs-ancetres-bagnards-293455</link>
+      <description>[The Conversation FR - Histoire] Entre 1788 et 1868, environ 162&amp;nbsp;000&amp;nbsp;bagnards ont été déportés en Australie. Longtemps cachée, cette ascendance jugée honteuse est devenue en cinquante&amp;nbsp;ans un motif de fierté pour de nombreux Australiens.</description>
+      <category>The Conversation FR - Histoire</category>
+      <guid isPermaLink="false">22920d2ee3e5a3c689d595f5d5e04a20f2e47776</guid>
+      <pubDate>Wed, 02 Dec 2026 11:14:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Moldavie : Après les drones russes, la guerre ?</title>
+      <link>https://theconversation.com/moldavie-apres-les-drones-russes-la-guerre-297806</link>
+      <description>[The Conversation FR - International] La Moldavie subit une pression russe croissante. Au-delà du risque militaire immédiat, Moscou cherche à fragiliser son orientation européenne.</description>
+      <category>The Conversation FR - International</category>
+      <guid isPermaLink="false">7738febdd4786716f6772f50682113112e7c1e6b</guid>
+      <pubDate>Wed, 02 Dec 2026 15:03:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Les pertes de l’armée russe ont doublé en un an, tandis que ses gains territoriaux sont quasi nuls</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/03/les-pertes-de-larmee-russe-ont-double-en-un-an-tandis-que-ses-gains-territoriaux-sont-quasi-nuls/</link>
+      <description>[Le Grand Continent] La corrélation entre pertes mensuelles et variation territoriale est négative entre janvier 2025 et novembre 2026 L’article Les pertes de l&amp;rsquo;armée russe ont doublé en un an, tandis que ses gains territoriaux sont quasi nuls est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">ac207c1e7b53a76660dd8424e5923ac7780f0179</guid>
+      <pubDate>Thu, 03 Dec 2026 05:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Dario Amodei appelle de nouveau à ralentir le développement de l’IA</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/03/dario-amodei-appelle-de-nouveau-a-ralentir-le-developpement-de-lia/</link>
+      <description>[Le Grand Continent] L’aggiornamento de la doctrine du fondateur et CEO d’Anthropic L’article Dario Amodei appelle de nouveau à ralentir le développement de l’IA est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">95750742cec1c4545f14239061394b8ee8feb709</guid>
+      <pubDate>Thu, 03 Dec 2026 05:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Xi verrouille le Parti avant de briguer un quatrième mandat</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/02/xi-verrouille-le-parti-avant-de-briguer-un-quatrieme-mandat/</link>
+      <description>[Le Grand Continent] Plus de 100 hauts responsables du PCC ont été sanctionnés depuis janvier L’article Xi verrouille le Parti avant de briguer un quatrième mandat est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">21af85d722d83ee20b7f16b60c5e60b414924581</guid>
+      <pubDate>Wed, 02 Dec 2026 18:09:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>En Asie centrale, les sanctions contre la Russie transforment l’économie</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/02/en-asie-centrale-les-sanctions-contre-la-russie-transforment-leconomie/</link>
+      <description>[Le Grand Continent] En dollars, le PIB du Kirghizistan a plus que doublé depuis le début de la guerre L’article En Asie centrale, les sanctions contre la Russie transforment l’économie est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">244462b466840710513fd5e0f50ea4fce86af90d</guid>
+      <pubDate>Wed, 02 Dec 2026 14:44:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Le prix caché de l’annulation de la dette européenne</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/02/le-prix-cache-de-lannulation-de-la-dette-europeenne/</link>
+      <description>[Le Grand Continent] Pourquoi il faut préserver l’indépendance de la BCE L’article Le prix caché de l’annulation de la dette européenne est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">bbc41e2203a36f24d3420bd4e960d35059f5b81f</guid>
+      <pubDate>Wed, 02 Dec 2026 14:34:00 +0000</pubDate>
+    </item>
     <item>
       <title>Comment l’Allemagne a basculé dans la dictature : l’année 1933 disséquée par l’historien Johann Chapoutot</title>
       <link>https://theconversation.com/comment-lallemagne-a-bascule-dans-la-dictature-lannee-1933-dissequee-par-lhistorien-johann-chapoutot-294104</link>
@@ -1526,86 +1606,6 @@
       <category>OpenEdition - Géoconfluences</category>
       <guid isPermaLink="false">9806ecf5b4183d1b4b0ea5010a74e1105d15a7a7</guid>
       <pubDate>Mon, 26 Oct 2026 09:09:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Études de cas</title>
-      <link>https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/mobilites-flux-et-transports/etudes-de-cas</link>
-      <description>[OpenEdition - Géoconfluences]</description>
-      <category>OpenEdition - Géoconfluences</category>
-      <guid isPermaLink="false">4a103cc33dc1b3eaf94f19468682b3f38054be55</guid>
-      <pubDate>Thu, 15 Oct 2026 11:06:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Innovation et transports publics : le cas de la Compagnie des Transports Strasbourgeois</title>
-      <link>https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/mobilites-flux-et-transports/articles-scientifiques/innovation-et-transports-publics-le-cas-de-la-cts</link>
-      <description>[OpenEdition - Géoconfluences] Comme beaucoup d'autres villes, Strasbourg avait démantelé son réseau de tramways pour laisser toute la place à l'automobile. Pourtant, la ville et son intercommunalité, l'Eurométropole, apparaissent aujourd'hui comme précurseurs pour la qualité de leur réseau et la part modale des transports en commun. Cet article raconte ce basculement en s'intéressant aux jeux d'acteurs dans ce système complexe qu'est la planification des transports et des mobilités urbaines.</description>
-      <category>OpenEdition - Géoconfluences</category>
-      <guid isPermaLink="false">88ce0f372524c74572885e52959b3122ac20fedb</guid>
-      <pubDate>Thu, 15 Oct 2026 07:15:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>La base étasunienne de Pituffik (Thulé) au Groenland : un site arctique stratégique pour la maîtrise du spatial et les alertes nucléaires</title>
-      <link>https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/arctique/articles-scientifiques/la-base-spatiale-etatsunienne-de-pituffik-thule-au-groenland</link>
-      <description>[OpenEdition - Géoconfluences] La base militaire de Pituffik, ou Thulé, au Groenland, est au cœur du dispositif stratégique étasunien dans le Grand Nord. Cette base, la plus septentrionale des États-Unis, sert deux objectifs. D'une part elle facilite le contrôle de l'espace extra-atmosphérique, en particulier des satellites militaires. D'autre part, elle joue un rôle important dans la détection par les États-Unis d'une éventuelle menace nucléaire balistique venue de Russie ou de Chine.</description>
-      <category>OpenEdition - Géoconfluences</category>
-      <guid isPermaLink="false">3417a9d15ae204c626162abbf70a307bff9300d2</guid>
-      <pubDate>Tue, 13 Oct 2026 08:20:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Lettre d'information n° 226</title>
-      <link>https://geoconfluences.ens-lyon.fr/a-propos/lettres-dinformation/lettre-information-226</link>
-      <description>[OpenEdition - Géoconfluences]</description>
-      <category>OpenEdition - Géoconfluences</category>
-      <guid isPermaLink="false">5a6c78fca6440e3f9f04cc71ae2002fa9eb3c2c2</guid>
-      <pubDate>Tue, 13 Oct 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Nouveautés en géographie sur les sites académiques — rentrée 2026</title>
-      <link>https://geoconfluences.ens-lyon.fr/actualites/veille/revues-de-presse/nouveautes-en-geographie-sur-les-sites-academiques-juillet-a-septembre-2026</link>
-      <description>[OpenEdition - Géoconfluences] De nombreux scénarios pédagogiques, des inspirations, des analyses de gestes professionnels, des formations, des concours ou des prix pour les élèves, des communications officielles, des conférences scientifiques, des outils numériques... Les portails histoire-géographie des sites académiques offrent un large éventail d'informations et de ressources pour l'enseignement.</description>
-      <category>OpenEdition - Géoconfluences</category>
-      <guid isPermaLink="false">abc789dcc2b29b359f45a7b570473ae87b23d15b</guid>
-      <pubDate>Fri, 09 Oct 2026 09:50:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>L’âge d’or artistique de Montmartre, 1875-1918</title>
-      <link>https://geoconfluences.ens-lyon.fr/actualites/ageoda/l2019age-d2019or-artistique-de-montmartre-1875-1918</link>
-      <description>[OpenEdition - Géoconfluences] Café géo</description>
-      <category>OpenEdition - Géoconfluences</category>
-      <guid isPermaLink="false">209a2611fd2e7bca3ee153624f86bd6e766bbca5</guid>
-      <pubDate>Wed, 07 Oct 2026 13:37:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Et si Socrate était le meilleur allié des enseignants face à l’intelligence artificielle ?</title>
-      <link>https://theconversation.com/et-si-socrate-etait-le-meilleur-allie-des-enseignants-face-a-lintelligence-artificielle-294543</link>
-      <description>[The Conversation FR - Éducation] Les dialogues de Platon montrent qu’apprendre, c’est en grande partie reconnaître ce que l’on ignore à travers un va-et-vient de réflexions. Face à l’intelligence artificielle, qui sait si bien répondre, la méthode socratique pourrait renouveler l’évaluation des étudiants.</description>
-      <category>The Conversation FR - Éducation</category>
-      <guid isPermaLink="false">7c3fb319e64b9d2a141aa84c99672363cf3ea09d</guid>
-      <pubDate>Sun, 08 Nov 2026 08:12:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Et si l’extrême droite allemande devait son succès à l’écologie ?</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/08/et-si-lextreme-droite-allemande-devait-son-succes-a-lecologie/</link>
-      <description>[Le Grand Continent] Au-delà de l’immigration, des données inédites sur le vote AfD révèlent le poids du ressentiment des travailleurs face à la transition L’article Et si l’extrême droite allemande devait son succès à l’écologie&amp;#160;? est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">72ea7276d2bb21a4dcbc47c0c6ad673dc7b08379</guid>
-      <pubDate>Sun, 08 Nov 2026 14:08:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Le Yunnan ou les contradictions du projet de puissance chinois</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/08/le-yunnan-ou-les-contradictions-du-projet-de-puissance-chinois/</link>
-      <description>[Le Grand Continent] Découvrir la province que le PCC veut ouvrir sur le monde tout en la figeant dans un orientalisme intérieur L’article Le Yunnan ou les contradictions du projet de puissance chinois est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">80a6c61f8f256dcb0aa8a0b1f89ccfa54107e669</guid>
-      <pubDate>Sun, 08 Nov 2026 12:36:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Économie russe : les pertes élevées en Ukraine pèsent sur le budget de l’État et des régions</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/08/economie-russe-les-pertes-elevees-en-ukraine-pesent-sur-le-budget-de-letat-et-des-regions/</link>
-      <description>[Le Grand Continent] En 2026, au moins dix régions ont diminué, reporté ou supprimé l’indemnité versée aux familles des combattants tués L’article Économie russe&amp;#160;: les pertes élevées en Ukraine pèsent sur le budget de l’État et des régions est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">433503b15b09c315f0e766b0ad984a4f90c884fd</guid>
-      <pubDate>Sun, 08 Nov 2026 05:30:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
