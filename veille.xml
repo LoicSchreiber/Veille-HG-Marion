@@ -6,7 +6,47 @@
     <atom:link href="https://loicschreiber.github.io/veille/veille.xml" rel="self" type="application/rss+xml"/>
     <description>Flux agrégé de 6 sources de veille.</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 04 Dec 2026 17:41:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 17:43:00 +0000</lastBuildDate>
+    <item>
+      <title>Avant Internet, les lecteurs faisaient déjà pression sur les auteurs pour sauver leurs héros préférés</title>
+      <link>https://theconversation.com/avant-internet-les-lecteurs-faisaient-deja-pression-sur-les-auteurs-pour-sauver-leurs-heros-preferes-297598</link>
+      <description>[The Conversation FR - Histoire] Sur Internet, les lecteurs de fanfictions suivent les récits par épisodes et échangent avec les auteurs. Dès les XVIIIᵉ et XIXᵉ&amp;nbsp;siècles, le public attendait déjà les livraisons de romans et cherchait à infléchir les intrigues.</description>
+      <category>The Conversation FR - Histoire</category>
+      <guid isPermaLink="false">4e6994e1a268509f420c176aadf573cdd6d64963</guid>
+      <pubDate>Sat, 05 Dec 2026 08:39:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Quand l’IA sait déjà répondre aux questions, comment évaluer les étudiants en école de commerce ?</title>
+      <link>https://theconversation.com/quand-lia-sait-deja-repondre-aux-questions-comment-evaluer-les-etudiants-en-ecole-de-commerce-297751</link>
+      <description>[The Conversation FR - Éducation] Face à l’essor de l’intelligence artificielle, les écoles de commerce doivent repenser leur enseignement. Un diplôme ne vaut désormais que par l’esprit critique qu’il certifie.</description>
+      <category>The Conversation FR - Éducation</category>
+      <guid isPermaLink="false">1e239defb2e82b245a22e3d3e3b05b10a4e0994f</guid>
+      <pubDate>Sat, 05 Dec 2026 08:41:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Malgré six millions de morts par an, les campagnes de prévention contre la pollution de l’air se heurtent à la réaction humaine du déni</title>
+      <link>https://theconversation.com/malgre-six-millions-de-morts-par-an-les-campagnes-de-prevention-contre-la-pollution-de-lair-se-heurtent-a-la-reaction-humaine-du-deni-293604</link>
+      <description>[The Conversation FR - International] Une étude menée en Inde souligne que le renforcement du pouvoir d’agir améliore la mémorisation des informations concernant la pollution de l’air.</description>
+      <category>The Conversation FR - International</category>
+      <guid isPermaLink="false">16ddbae0055c1b470661ada5360402993b867050</guid>
+      <pubDate>Sat, 05 Dec 2026 08:40:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Dans la tête de l’économiste de la révolution Milei</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/05/dans-la-tete-de-leconomiste-de-la-revolution-milei/</link>
+      <description>[Le Grand Continent] Entretien fleuve avec le ministre argentin de la Dérégulation et de la Transformation de l’État L’article Dans la tête de l’économiste de la révolution Milei est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">313e398ad272c0c2a143a6bea9eb48c70a19b048</guid>
+      <pubDate>Sat, 05 Dec 2026 14:16:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Les électorats de Marine Le Pen et de Giorgia Meloni ont plus de divergences que de points communs</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/05/les-electorats-de-marine-le-pen-et-de-giorgia-meloni-ont-plus-de-divergences-que-de-points-communs/</link>
+      <description>[Le Grand Continent] Le grand contexte de la rencontre d’Atreju, à partir de données Cluster 17 exclusives L’article Les électorats de Marine Le Pen et de Giorgia Meloni ont plus de divergences que de points communs est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">766d1afa820a8816f7c4027f481620590417e3a7</guid>
+      <pubDate>Sat, 05 Dec 2026 05:30:00 +0000</pubDate>
+    </item>
     <item>
       <title>Égypte ancienne : il y a plus de 3 000 ans, les ouvriers des tombes des pharaons se mettaient en grève</title>
       <link>https://theconversation.com/egypte-ancienne-il-y-a-plus-de-3-000-ans-les-ouvriers-des-tombes-des-pharaons-se-mettaient-en-greve-297252</link>
@@ -1566,46 +1606,6 @@
       <category>The Conversation FR - International</category>
       <guid isPermaLink="false">3d88eafdddbc947eb6c0368ba553b843e98db5c2</guid>
       <pubDate>Mon, 09 Nov 2026 16:01:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>La Francophonie, multilatéralisme des faibles ?</title>
-      <link>https://theconversation.com/la-francophonie-multilateralisme-des-faibles-295369</link>
-      <description>[The Conversation FR - International] La Francophonie peut-elle redevenir une coalition capable de peser quand ses membres le décident&amp;nbsp;?</description>
-      <category>The Conversation FR - International</category>
-      <guid isPermaLink="false">29b418f4ed8e2a8208a9fbf296377f20149cb1ac</guid>
-      <pubDate>Sun, 08 Nov 2026 08:11:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>La France et la blessure de la grandeur</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/09/la-france-et-la-blessure-de-la-grandeur/</link>
-      <description>[Le Grand Continent] Une enquête exclusive révèle une France tiraillée entre nostalgie, défiance et espoir L’article La France et la blessure de la grandeur est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">c50c7eae1f7a8717474dee02a90d3d7cb30e2697</guid>
-      <pubDate>Mon, 09 Nov 2026 19:12:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Négociations Ukraine-Russie à Abou Dhabi : que révèle la composition de la délégation russe ?</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/09/negociations-ukraine-russie-a-abou-dhabi-que-revele-la-composition-de-la-delegation-russe/</link>
-      <description>[Le Grand Continent] Rien n’indique que Poutine envisage de mettre fin à la guerre L’article Négociations Ukraine-Russie à Abou Dhabi&amp;#160;: que révèle la composition de la délégation russe&amp;#160;? est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">185ef90f13615eb3641586da7289db5a95234ccd</guid>
-      <pubDate>Mon, 09 Nov 2026 18:43:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>L’électrification progresse quatre fois trop lentement pour atteindre l’objectif de la COP 31</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/09/lelectrification-progresse-quatre-fois-trop-lentement-pour-atteindre-lobjectif-de-la-cop-31/</link>
-      <description>[Le Grand Continent] Près d’un pays sur trois voit son électrification stagner ou reculer depuis 2014 L’article L’électrification progresse quatre fois trop lentement pour atteindre l’objectif de la COP 31 est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">dc6a6f76f682e483346a9bc000a9166eca95b5ba</guid>
-      <pubDate>Mon, 09 Nov 2026 12:09:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>L’Europe qu’il nous faut</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/09/tondelier-europe-quil-nous-faut/</link>
-      <description>[Le Grand Continent] Pour la candidate des Écologistes à la présidentielle, dessiner les contours d’une «&amp;#160;puissance de paix&amp;#160;» exige un saut et une révolution L’article L’Europe qu’il nous faut est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">04a5f95ce20746669f3f7a3ed429281811918487</guid>
-      <pubDate>Mon, 09 Nov 2026 05:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
