@@ -6,7 +6,95 @@
     <atom:link href="https://loicschreiber.github.io/veille/veille.xml" rel="self" type="application/rss+xml"/>
     <description>Flux agrégé de 6 sources de veille.</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 09 Dec 2026 23:51:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 02:17:00 +0000</lastBuildDate>
+    <item>
+      <title>Retour sur la « Panique de 1825 » en Angleterre ou l'une des premières crises financières modernes</title>
+      <link>https://theconversation.com/retour-sur-la-panique-de-1825-en-angleterre-ou-lune-des-premieres-crises-financieres-modernes-272374</link>
+      <description>[The Conversation FR - Histoire] En 1825, une crise financière éclate en Angleterre avec la faillite de centaines de banques et le défaut de paiement d’État comme la Colombie.</description>
+      <category>The Conversation FR - Histoire</category>
+      <guid isPermaLink="false">2ab3d491cd107279d6f0a52b75491d6284f14bb1</guid>
+      <pubDate>Thu, 10 Dec 2026 15:46:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Quand la « panique de 1825 » en Angleterre participe à la refonte du système financier et l’émergence du rôle de prêteur en dernier ressort</title>
+      <link>https://theconversation.com/quand-la-panique-de-1825-en-angleterre-participe-a-la-refonte-du-systeme-financier-et-lemergence-du-role-de-preteur-en-dernier-ressort-297858</link>
+      <description>[The Conversation FR - Histoire] Pour enrayer la crise financière de 1825, la Banque d’Angleterre devient prêteur en dernier ressort, c’est-à-dire qu’elle apporte des liquidités en urgences aux banques.</description>
+      <category>The Conversation FR - Histoire</category>
+      <guid isPermaLink="false">9e7205775e911243199c5abcbbac596664036985</guid>
+      <pubDate>Thu, 10 Dec 2026 15:25:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Lire sur écran : comment le « scrolling » influence-t-il nos lectures ?</title>
+      <link>https://theconversation.com/lire-sur-ecran-comment-le-scrolling-influence-t-il-nos-lectures-298646</link>
+      <description>[The Conversation FR - Éducation] Si contrôler le défilement d’un texte avec une souris aide les adultes à rechercher des informations, les adolescents seraient plus à l’aise avec le défilement automatique.</description>
+      <category>The Conversation FR - Éducation</category>
+      <guid isPermaLink="false">631536864a6638c26f6e743c95d9cb57f24f3060</guid>
+      <pubDate>Thu, 10 Dec 2026 15:25:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>L’AfD prend le pouvoir en Saxe : quelles implications pour l’Allemagne et l’Europe ?</title>
+      <link>https://theconversation.com/lafd-prend-le-pouvoir-en-saxe-quelles-implications-pour-lallemagne-et-leurope-298888</link>
+      <description>[The Conversation FR - International] L’élection du leader local de l’AfD à la tête de la Saxe représente un tournant pour l’Allemagne et possiblement pour l’Europe.</description>
+      <category>The Conversation FR - International</category>
+      <guid isPermaLink="false">43de5446cf0a1f1a3f98357f82e606711e4d9908</guid>
+      <pubDate>Thu, 10 Dec 2026 15:26:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>L’Afrique du Sud est-elle entrée dans le post-post-apartheid ?</title>
+      <link>https://theconversation.com/lafrique-du-sud-est-elle-entree-dans-le-post-post-apartheid-297805</link>
+      <description>[The Conversation FR - International] En Afrique du Sud, le déclin de l’ANC bouleverse le paysage politique : entre poussée populiste, coalitions fragiles et abstention, une nouvelle ère s’ouvre.</description>
+      <category>The Conversation FR - International</category>
+      <guid isPermaLink="false">fe2b8bcb864bf16fe6ebc37a8726bb41fd273b76</guid>
+      <pubDate>Thu, 10 Dec 2026 15:26:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>« Compter sur quelqu’un de l’autre côté de l’océan n’est pas une stratégie » : Oleksandr Kamyshin</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/10/compter-sur-quelquun-de-lautre-cote-de-locean-nest-pas-une-strategie-oleksandr-kamyshin/</link>
+      <description>[Le Grand Continent] L'Ukraine et l'Arabie saoudite dépendent toutes deux du système américain Patriot, faute d'alternative européenne L’article «&amp;#160;Compter sur quelqu&amp;rsquo;un de l&amp;rsquo;autre côté de l&amp;rsquo;océan n&amp;rsquo;est pas une stratégie&amp;#160;»&amp;#160;: Oleksandr Kamyshin est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">73bff21b51fe67890eee373f849c250138195fbd</guid>
+      <pubDate>Thu, 10 Dec 2026 18:11:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Poutine et Trump « ont énormément contribué » à la transition énergétique européenne, selon Teresa Ribera</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/10/poutine-et-trump-ont-enormement-contribue-a-la-transition-energetique-europeenne-selon-teresa-ribera/</link>
+      <description>[Le Grand Continent] Pour la vice-présidente exécutive de la Commission, la Russie et les États-Unis ont, malgré eux, accéléré la sortie des fossiles L’article Poutine et Trump «&amp;#160;ont énormément contribué&amp;#160;» à la transition énergétique européenne, selon Teresa Ribera est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">c3bbdf6581767d565fdbcc41f57adc8770f2984c</guid>
+      <pubDate>Thu, 10 Dec 2026 14:12:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Le PDG de Harmattan AI juge « logique » d’échanger de la souveraineté sur la dissuasion française contre des investissements allemands dans la défense</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/10/le-pdg-de-harmattan-ai-juge-logique-dechanger-de-la-souverainete-sur-la-dissuasion-francaise-contre-des-investissements-allemands-dans-la-defense/</link>
+      <description>[Le Grand Continent] L'Europe n'est pas prête pour un conflit de haute intensité jugé possible d'ici deux ans, selon Mouad M'Ghari L’article Le PDG de Harmattan AI juge «&amp;#160;logique&amp;#160;» d&amp;rsquo;échanger de la souveraineté sur la dissuasion française contre des investissements allemands dans la défense est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">306a32d07085d3fc2151cdc6a97109baa3fce9b9</guid>
+      <pubDate>Thu, 10 Dec 2026 12:26:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Il faut bâtir l’Europe des nations libres et encordées</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/10/il-faut-batir-leurope-des-nations-libres-et-encordees/</link>
+      <description>[Le Grand Continent] L’ancien Premier ministre tire les leçons du Brexit et propose une autre manière d’envisager la puissance européenne L’article Il faut bâtir l’Europe des nations libres et encordées est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">1d835df4fab614c608c1ae788229bc3bb854db30</guid>
+      <pubDate>Thu, 10 Dec 2026 11:43:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pourquoi l’Europe a mis douze ans à se doter d’un format pour négocier la paix en Ukraine</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/10/pourquoi-leurope-a-mis-douze-ans-a-se-doter-dun-format-pour-negocier-la-paix-en-ukraine/</link>
+      <description>[Le Grand Continent] Le Premier ministre croate attribue le retard européen à l'échec du format Normandie L’article Pourquoi l&amp;rsquo;Europe a mis douze ans à se doter d&amp;rsquo;un format pour négocier la paix en Ukraine est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">a6f9c7205fa03ced4997612642a8279bd0fa0a6f</guid>
+      <pubDate>Thu, 10 Dec 2026 09:46:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Les jeunes Européens se considèrent comme une génération sacrifiée</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/10/les-jeunes-europeens-se-considerent-comme-une-generation-sacrifiee/</link>
+      <description>[Le Grand Continent] Notre nouveau sondage Eurobazooka révèle une fracture générationnelle L’article Les jeunes Européens se considèrent comme une génération sacrifiée est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">52e61a84a302c06493ec6722d19f630d84f9a1c2</guid>
+      <pubDate>Thu, 10 Dec 2026 08:11:00 +0000</pubDate>
+    </item>
     <item>
       <title>En Chine, jusqu’où le journalisme d’investigation peut-il aller ?</title>
       <link>https://theconversation.com/en-chine-jusquou-le-journalisme-dinvestigation-peut-il-aller-298224</link>
@@ -1518,94 +1606,6 @@
       <category>Le Grand Continent</category>
       <guid isPermaLink="false">dce14807e564b6c8a2ef9650ea7622cd99ead13c</guid>
       <pubDate>Sat, 14 Nov 2026 13:15:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pourquoi il faut prêter attention à la courbe de popularité de Poutine</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/14/pourquoi-il-faut-preter-attention-a-la-courbe-de-popularite-de-poutine/</link>
-      <description>[Le Grand Continent] Par le passé, Poutine a choisi l’escalade pour remonter sa cote L’article Pourquoi il faut prêter attention à la courbe de popularité de Poutine est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">0f22574a78ddc239017a97c880d74be607f94e3f</guid>
-      <pubDate>Sat, 14 Nov 2026 05:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>La prochaine révolution de l’IA sera biologique</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/14/la-prochaine-revolution-de-lia-sera-biologique/</link>
-      <description>[Le Grand Continent] Si l’IA pourrait guérir le cancer, pourquoi avons-nous surtout peur qu’elle nous tue tous&amp;#160;? L’article La prochaine révolution de l’IA sera biologique est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">dfc2a4df29e5b8741a6071d2dc9c555b620ab0bc</guid>
-      <pubDate>Sat, 14 Nov 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>À Dallas, les nationalistes chrétiens préparent l’après-Trump</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/13/a-dallas-les-nationalistes-chretiens-preparent-lapres-trump/</link>
-      <description>[Le Grand Continent] Une nouvelle vague nationaliste est-elle en train de radicaliser davantage la droite américaine&amp;#160;? L’article À Dallas, les nationalistes chrétiens préparent l’après-Trump est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">2c695c5f4c9a781287b4b2639e13c9fc211f21bd</guid>
-      <pubDate>Fri, 13 Nov 2026 18:11:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Espagne : la « priorité nationale », une réponse à la crise du logement qui pourrait l’aggraver</title>
-      <link>https://theconversation.com/espagne-la-priorite-nationale-une-reponse-a-la-crise-du-logement-qui-pourrait-laggraver-296556</link>
-      <description>[The Conversation FR - International] En Espagne, la « priorité nationale » placerait les nationaux en tête de file pour le logement social et les aides. Présentée comme du bon sens, cette cousine de la « préférence nationale » française pourrait aggraver la crise du logement.</description>
-      <category>The Conversation FR - International</category>
-      <guid isPermaLink="false">50d3c37d2c96381f053d591953b4b26911dd778f</guid>
-      <pubDate>Fri, 13 Nov 2026 11:49:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Aux États-Unis, les arrestations d’immigrés n’ont profité ni à l’emploi ni aux salaires des travailleurs nés dans le pays</title>
-      <link>https://theconversation.com/aux-etats-unis-les-arrestations-dimmigres-nont-profite-ni-a-lemploi-ni-aux-salaires-des-travailleurs-nes-dans-le-pays-296559</link>
-      <description>[The Conversation FR - International] Donald Trump promettait que les expulsions massives libéreraient des emplois pour les Américains. Là où la police de l’immigration a multiplié les arrestations, l’emploi des travailleurs nés aux États-Unis a reculé, sans hausse de salaire.</description>
-      <category>The Conversation FR - International</category>
-      <guid isPermaLink="false">ee636ac2fe6bf12952a8a8dd63673e89acfcf274</guid>
-      <pubDate>Fri, 13 Nov 2026 11:47:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Le changement climatique fait-il augmenter les migrations ? Pourquoi les chercheurs ne s’accordent pas sur les preuves</title>
-      <link>https://theconversation.com/le-changement-climatique-fait-il-augmenter-les-migrations-pourquoi-les-chercheurs-ne-saccordent-pas-sur-les-preuves-296558</link>
-      <description>[The Conversation FR - International] Une consultation d’experts menée par des chercheurs espagnols révèle un consensus limité sur le lien entre climat et migrations. Or, le réchauffement va plus vite que les décisions politiques qui pourraient protéger les plus vulnérables.</description>
-      <category>The Conversation FR - International</category>
-      <guid isPermaLink="false">aa76cdd11f4c5a7d552172dbdc09c33c3c1a12ea</guid>
-      <pubDate>Fri, 13 Nov 2026 11:47:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>En Australie, l’immigration recule, mais l’inquiétude grandit : pourquoi les chiffres ne suffisent pas</title>
-      <link>https://theconversation.com/en-australie-limmigration-recule-mais-linquietude-grandit-pourquoi-les-chiffres-ne-suffisent-pas-296557</link>
-      <description>[The Conversation FR - International] En Australie, le solde migratoire a reculé de 45&amp;nbsp;% depuis son pic de 2023. Pourtant, l’inquiétude grandit face à l’immigration&amp;nbsp;: les chiffres et le poids politique du sujet suivent des trajectoires opposées.</description>
-      <category>The Conversation FR - International</category>
-      <guid isPermaLink="false">4a857a7ddaa5c809dae639b2f88ade86b3c06a07</guid>
-      <pubDate>Fri, 13 Nov 2026 11:47:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Combien de temps Poutine peut-il encore financer sa guerre ?</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/13/combien-de-temps-poutine-peut-il-encore-financer-sa-guerre/</link>
-      <description>[Le Grand Continent] Le Kremlin fait peser un poids croissant sur la population et l’économie russe L’article Combien de temps Poutine peut-il encore financer sa guerre&amp;#160;? est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">76b2f420fd13fe54059b9e5d540e53e93dc2c64a</guid>
-      <pubDate>Fri, 13 Nov 2026 14:53:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>La crise pétrolière est-elle terminée ?</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/13/la-crise-petroliere-est-elle-terminee/</link>
-      <description>[Le Grand Continent] Pour la première fois depuis février, l’offre de pétrole dépasse la demande L’article La crise pétrolière est-elle terminée&amp;#160;? est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">efa273a9665711c306454d55e0d1f71c9d4136b8</guid>
-      <pubDate>Fri, 13 Nov 2026 12:26:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Guerre en Ukraine : quel est le plan des Européens pour revenir dans le jeu des négociations ?</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/13/guerre-en-ukraine-quel-est-le-plan-des-europeens-pour-revenir-dans-le-jeu-des-negociations/</link>
-      <description>[Le Grand Continent] Paris et Berlin sont réticents à l’idée de désigner un représentant européen L’article Guerre en Ukraine&amp;#160;: quel est le plan des Européens pour revenir dans le jeu des négociations&amp;#160;? est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">76d8dcf6195eb2d1b445d6a4f5733018ca05c74a</guid>
-      <pubDate>Fri, 13 Nov 2026 05:58:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>D’où viennent les langues germaniques et celtiques ? L’ADN ancien livre des indices</title>
-      <link>https://theconversation.com/dou-viennent-les-langues-germaniques-et-celtiques-ladn-ancien-livre-des-indices-296302</link>
-      <description>[The Conversation FR - Histoire] L’étude des migrations préhistoriques met en évidence la diffusion des langues germaniques et celtiques en Europe. La génétique aide à tester ces scénarios, même si l’ADN ne peut pas révéler la langue que parle un individu.</description>
-      <category>The Conversation FR - Histoire</category>
-      <guid isPermaLink="false">1a20008600aa5ec9c4e4313c5e83ef5974b7f2c8</guid>
-      <pubDate>Thu, 12 Nov 2026 16:10:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
