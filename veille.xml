@@ -6,7 +6,31 @@
     <atom:link href="https://loicschreiber.github.io/veille/veille.xml" rel="self" type="application/rss+xml"/>
     <description>Flux agrégé de 6 sources de veille.</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 12 Dec 2026 02:06:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 00:49:00 +0000</lastBuildDate>
+    <item>
+      <title>Pénuries d’enseignants : l’histoire peut-elle nous aider à anticiper les crises ?</title>
+      <link>https://theconversation.com/penuries-denseignants-lhistoire-peut-elle-nous-aider-a-anticiper-les-crises-298455</link>
+      <description>[The Conversation FR - Histoire] L’histoire de l’éducation révèle un mécanisme oublié&amp;nbsp;: les alternances entre manque et excédent de candidats. Remettre en perspective les pénuries d’enseignants invite à penser les politiques de recrutement dans le temps long.</description>
+      <category>The Conversation FR - Histoire</category>
+      <guid isPermaLink="false">26ec6dbc336da5ba0c4d02d4dc3e5a554ddc2efc</guid>
+      <pubDate>Sat, 12 Dec 2026 08:45:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Dans « Dune », l’Orient fantasmé de la science-fiction</title>
+      <link>https://theconversation.com/dans-dune-lorient-fantasme-de-la-science-fiction-298527</link>
+      <description>[The Conversation FR - Histoire] Le roman de Franck Herbert et son adaptation au cinéma en font l’œuvre la plus emblématique de l’orientalisme en science-fiction, même s’il est aussi ancré dans l’anticolonialisme.</description>
+      <category>The Conversation FR - Histoire</category>
+      <guid isPermaLink="false">ad4800b9aed4c7d39b12991023e80ec69a9ed733</guid>
+      <pubDate>Sat, 12 Dec 2026 08:44:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>La Russie cible le débat démocratique européen avec des opérations d’ingérence</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/12/la-russie-cible-le-debat-democratique-europeen-avec-des-operations-dingerence/</link>
+      <description>[Le Grand Continent] Du 5 au 11 décembre, la revue a recensé 12 actions hostiles contre l'Europe L’article La Russie cible le débat démocratique européen avec des opérations d&amp;rsquo;ingérence est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">7fec2d95878e4e83c28c0347e87f6cb210bf758b</guid>
+      <pubDate>Sat, 12 Dec 2026 16:53:00 +0000</pubDate>
+    </item>
     <item>
       <title>Pourquoi Hanoukka célèbre la reconquête du Temple de Jérusalem</title>
       <link>https://theconversation.com/pourquoi-hanoukka-celebre-la-reconquete-du-temple-de-jerusalem-299028</link>
@@ -1582,30 +1606,6 @@
       <category>The Conversation FR - Éducation</category>
       <guid isPermaLink="false">76f2a678e7d235214a6be99984ac00a536fee50e</guid>
       <pubDate>Sun, 15 Nov 2026 07:26:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Le pastoralisme, risque ou solution face au changement climatique ? L’évolution du regard porté par les COP climat</title>
-      <link>https://theconversation.com/le-pastoralisme-risque-ou-solution-face-au-changement-climatique-levolution-du-regard-porte-par-les-cop-climat-296191</link>
-      <description>[The Conversation FR - International] À la fois victime du changement climatique et facteur d’impact ou solution, le pastoralisme échappe aux définitions simplistes.</description>
-      <category>The Conversation FR - International</category>
-      <guid isPermaLink="false">28e43839969b1e9805b6933f0d64c69b3c200f75</guid>
-      <pubDate>Sun, 15 Nov 2026 07:27:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Guangdong, aux sources du nouveau choc chinois</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/15/guangdong-aux-sources-du-nouveau-choc-chinois/</link>
-      <description>[Le Grand Continent] Pour saisir ce que la Chine exporte aujourd’hui, il faut regarder ce qu’elle a d’abord réorganisé chez elle. L’article Guangdong, aux sources du nouveau choc chinois est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">6c377e8ecd1b0086627609829063a58a67f0ca1c</guid>
-      <pubDate>Sun, 15 Nov 2026 13:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Le soleil noir de la gauche</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/15/le-soleil-noir-de-la-gauche/</link>
-      <description>[Le Grand Continent] Ce que la jeunesse est en train de nous révéler, c’est l’horizon perdu de la démocratie L’article Le soleil noir de la gauche est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">90821fa8e11b4529641bcb09c167be9fd9c750c6</guid>
-      <pubDate>Sun, 15 Nov 2026 08:16:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
