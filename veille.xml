@@ -6,7 +6,111 @@
     <atom:link href="https://loicschreiber.github.io/veille/veille.xml" rel="self" type="application/rss+xml"/>
     <description>Flux agrégé de 5 sources de veille.</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:28:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:03:00 +0000</lastBuildDate>
+    <item>
+      <title>« Dune » : de Paul Atréides à Jean sans Terre, le droit comme arme d’influence massive</title>
+      <link>https://theconversation.com/dune-de-paul-atreides-a-jean-sans-terre-le-droit-comme-arme-dinfluence-massive-298525</link>
+      <description>[The Conversation FR - Histoire] «&amp;nbsp;Dune&amp;nbsp;», qui s’inspire de l’époque féodale, donne une occasion parfaite d’explorer le «&amp;nbsp;lawfare&amp;nbsp;», l’utilisation stratégique du droit pour affaiblir un adversaire.</description>
+      <category>The Conversation FR - Histoire</category>
+      <guid isPermaLink="false">06647f01d325b0739c781bb76da192e1f25e12fa</guid>
+      <pubDate>Mon, 14 Dec 2026 15:43:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>En Angleterre, au début du XIXᵉ siècle, les luddites défendaient leurs métiers, pas un monde sans machines</title>
+      <link>https://theconversation.com/en-angleterre-au-debut-du-xix-siecle-les-luddites-defendaient-leurs-metiers-pas-un-monde-sans-machines-298754</link>
+      <description>[The Conversation FR - Histoire] En 1811, dans l’Angleterre du Nottinghamshire, des ouvriers du textile brisèrent des machines pour défendre leur travail. Aujourd’hui, le mot «&amp;nbsp;luddite&amp;nbsp;» sert encore à taxer d’arriérations les critiques de l’intelligence artificielle.</description>
+      <category>The Conversation FR - Histoire</category>
+      <guid isPermaLink="false">a5570081cdad59f2bf9d7c678d3599174dc8300e</guid>
+      <pubDate>Mon, 14 Dec 2026 15:35:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Retour sur la Panique de 1825 en Angleterre, l’une des premières crises financières modernes</title>
+      <link>https://theconversation.com/retour-sur-la-panique-de-1825-en-angleterre-lune-des-premieres-crises-financieres-modernes-272374</link>
+      <description>[The Conversation FR - Histoire] En 1825, une crise financière éclate en Angleterre avec la faillite de centaines de banques et le défaut de paiement d’États comme la Colombie.</description>
+      <category>The Conversation FR - Histoire</category>
+      <guid isPermaLink="false">c5fea927b37b3fe01f826fa701863614eb0d9486</guid>
+      <pubDate>Thu, 10 Dec 2026 15:46:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Keisha Lance Bottoms, une femme noire, élue gouverneure aux États-Unis : une première historique… sur fond de fragilisation des droits civiques</title>
+      <link>https://theconversation.com/keisha-lance-bottoms-une-femme-noire-elue-gouverneure-aux-etats-unis-une-premiere-historique-sur-fond-de-fragilisation-des-droits-civiques-298579</link>
+      <description>[The Conversation FR - International] Victorieuse en Géorgie, Keisha Lance Bottoms a brisé plusieurs plafonds de verre, dans un contexte marqué par certains reculs des droits politiques des minorités.</description>
+      <category>The Conversation FR - International</category>
+      <guid isPermaLink="false">2f16acc0c3caab5be6f30bfe07b14bca1eacbbba</guid>
+      <pubDate>Mon, 14 Dec 2026 15:38:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>L’avenir avec l’IA : rêvons-nous de l’esclavage technologique ?</title>
+      <link>https://theconversation.com/lavenir-avec-lia-revons-nous-de-lesclavage-technologique-297246</link>
+      <description>[The Conversation FR - International] L’IA promet une abondance universelle, mais son autonomie croissante pose une question fondamentale&amp;nbsp;: peut-on créer une intelligence supérieure tout en la maintenant asservie&amp;nbsp;?</description>
+      <category>The Conversation FR - International</category>
+      <guid isPermaLink="false">4d928ac86febe0d3079d568b54a3bb6a470cc5bc</guid>
+      <pubDate>Mon, 14 Dec 2026 15:36:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Un quart des pays du monde ont été touchés par des frappes de drones en 2026</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/15/un-quart-des-pays-du-monde-ont-ete-touches-par-des-frappes-de-drones-en-2026/</link>
+      <description>[Le Grand Continent] L'Ukraine a concentré à elle seule 58&amp;#160;% de ces frappes L’article Un quart des pays du monde ont été touchés par des frappes de drones en 2026 est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">3b49f1a86c52023277fdf92df5f7b1ba7a66492f</guid>
+      <pubDate>Tue, 15 Dec 2026 05:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Les nouvelles fonderies de la guerre</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/15/les-nouvelles-fonderies-de-la-guerre/</link>
+      <description>[Le Grand Continent] Pour le Commandant suprême allié pour la transformation de l'OTAN, l'Europe n'a plus le temps d'hésiter sur sa place dans la guerre de l'IA L’article Les nouvelles fonderies de la guerre est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">511ef917eaea15bcd8c9ba270806db2eb7e6f143</guid>
+      <pubDate>Tue, 15 Dec 2026 05:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Poutine prépare la Russie à vingt-cinq ans de guerre</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/14/poutine-prepare-la-russie-a-vingt-cinq-ans-de-guerre/</link>
+      <description>[Le Grand Continent] Le Manifeste pour le XXIe siècle du parti poutiniste traduit et commenté L’article Poutine prépare la Russie à vingt-cinq ans de guerre est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">4e65fb0b74aa736c59e4ada6d0c0f6619c42cb24</guid>
+      <pubDate>Mon, 14 Dec 2026 18:51:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Qui sont les nouveaux cardinaux créés par Léon XIV ?</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/14/qui-sont-les-nouveaux-cardinaux-crees-par-leon-xiv/</link>
+      <description>[Le Grand Continent] Une prosopographie signée par le vaticaniste de la revue L’article Qui sont les nouveaux cardinaux créés par Léon XIV&amp;#160;? est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">43e280a7457381d76aa1cfaacde30f18f90eb123</guid>
+      <pubDate>Mon, 14 Dec 2026 17:50:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Xi devrait voir Trump plus souvent que Poutine en 2026</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/14/xi-devrait-voir-trump-plus-souvent-que-poutine-en-2026/</link>
+      <description>[Le Grand Continent] Trump et son homologue chinois se rencontreront mardi pour la quatrième fois de l'année L’article Xi devrait voir Trump plus souvent que Poutine en 2026 est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">d825e4d443a22337c85083892508ab325958c596</guid>
+      <pubDate>Mon, 14 Dec 2026 16:21:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>En une semaine, les chances de victoire de Marine Le Pen ont chuté de plus d’un point par jour</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/14/en-une-semaine-les-chances-de-victoire-de-marine-le-pen-ont-chute-de-plus-dun-point-par-jour/</link>
+      <description>[Le Grand Continent] Cette baisse profite presque entièrement à David Lisnard L’article En une semaine, les chances de victoire de Marine Le Pen ont chuté de plus d’un point par jour est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">265006d2bc090d2d647f0da450eb46046a9a479c</guid>
+      <pubDate>Mon, 14 Dec 2026 09:24:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Le G20 s’ouvre au Doral, à Miami</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/14/le-g20-souvre-au-doral-a-miami/</link>
+      <description>[Le Grand Continent] À partir d’aujourd’hui, 14 décembre et pour deux jours, Donald Trump accueille le sommet du G20 à Miami, dans son complexe de golf L’article Le G20 s’ouvre au Doral, à Miami est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">92839bd600b1c0088748c224f9da06967833843c</guid>
+      <pubDate>Mon, 14 Dec 2026 07:54:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Comment Bruno Retailleau veut présider la France. Entretien exclusif</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/</link>
+      <description>[Le Grand Continent] Le troisième épisode de notre série d'entretiens présidentiels nous a amenés au siège des Républicains L’article Comment Bruno Retailleau veut présider la France. Entretien exclusif est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">a5ab7bae388d620a1b536215d413e228a81668d4</guid>
+      <pubDate>Mon, 14 Dec 2026 07:11:00 +0000</pubDate>
+    </item>
     <item>
       <title>Comment augmenter l’immigration ? La souveraineté au siècle des Lumières</title>
       <link>https://theconversation.com/comment-augmenter-limmigration-la-souverainete-au-siecle-des-lumieres-298047</link>
@@ -1502,110 +1606,6 @@
       <category>The Conversation FR - Histoire</category>
       <guid isPermaLink="false">711bca1f95efd3bae600187065f5409f8379fcff</guid>
       <pubDate>Tue, 17 Nov 2026 14:59:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Visa vacances-travail : l’Australie fait marche arrière, mais allonge le travail régional</title>
-      <link>https://theconversation.com/visa-vacances-travail-laustralie-fait-marche-arriere-mais-allonge-le-travail-regional-296849</link>
-      <description>[The Conversation FR - International] Avec 23&amp;nbsp;628 visas accordés au second semestre 2025, les Français sont les deuxièmes bénéficiaires du programme vacances-travail en Australie. Le pays en change encore les règles pour ceux qui veulent prolonger leur séjour.</description>
-      <category>The Conversation FR - International</category>
-      <guid isPermaLink="false">08ac70bfb8380339203601f1438fae5ab014b58e</guid>
-      <pubDate>Tue, 17 Nov 2026 18:06:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Du pain et des jeux à Washington D.C., ou l’imaginaire impérial de Donald Trump</title>
-      <link>https://theconversation.com/du-pain-et-des-jeux-a-washington-d-c-ou-limaginaire-imperial-de-donald-trump-294585</link>
-      <description>[The Conversation FR - International] Trump a cherché à instrumentaliser les 250&amp;nbsp;ans de l’indépendance des États-Unis pour détourner l’attention des divisions et des difficultés économiques du pays.</description>
-      <category>The Conversation FR - International</category>
-      <guid isPermaLink="false">b3756957b73c0561f294e69041baf475e2c41c58</guid>
-      <pubDate>Tue, 17 Nov 2026 16:14:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Détroit d’Ormuz : le droit de la mer à l’épreuve de la force</title>
-      <link>https://theconversation.com/detroit-dormuz-le-droit-de-la-mer-a-lepreuve-de-la-force-295704</link>
-      <description>[The Conversation FR - International] Le blocage d’Ormuz révèle les limites du droit international&amp;nbsp;: face à la menace iranienne et au bras de fer avec Washington, la force l’emporte sur les règles.</description>
-      <category>The Conversation FR - International</category>
-      <guid isPermaLink="false">884f961b309890d86899302f2b44730972f9fcca</guid>
-      <pubDate>Tue, 17 Nov 2026 16:13:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Comment combler le déficit de financement climatique ?</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/17/comment-combler-le-deficit-de-financement-climatique/</link>
-      <description>[Le Grand Continent] En suivant la trajectoire actuelle, à peine plus d’un tiers de l’objectif de 1 300 milliards de dollars serait atteint en 2035 L’article Comment combler le déficit de financement climatique&amp;#160;? est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">cf5d7c5c87907f9ffd72716678cee82f515fd0d4</guid>
-      <pubDate>Tue, 17 Nov 2026 17:54:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>L’hallucination douguinienne de la tripolarité</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/17/lhallucination-douguinienne-de-la-tripolarite/</link>
-      <description>[Le Grand Continent] La carte d’un monde «&amp;#160;tripolaire&amp;#160;» diffusée par Alexandre Douguine avant le sommet de Shenzhen flatte une Russie qui surestime sa puissance L’article L’hallucination douguinienne de la tripolarité est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">11eb4c28491543fd33432927a21d5cb81d732179</guid>
-      <pubDate>Tue, 17 Nov 2026 17:08:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Les pannes et piratages informatiques se multiplient aux États-Unis</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/17/les-pannes-et-piratages-informatiques-se-multiplient-aux-etats-unis/</link>
-      <description>[Le Grand Continent] L’empire numérique américain est-il en train de vaciller&amp;#160;? L’article Les pannes et piratages informatiques se multiplient aux États-Unis est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">cca70a662f69814c9da1d5ce7853ed365f505e9c</guid>
-      <pubDate>Tue, 17 Nov 2026 12:20:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Après la démission de Jensen Huang, Nvidia et le secteur de l’IA sous pression</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/17/apres-la-demission-de-jensen-huang-nvidia-et-le-secteur-de-lia-sous-pression/</link>
-      <description>[Le Grand Continent] Pour la première fois depuis 1999, Huang ne présentera pas les résultats de Nvidia L’article Après la démission de Jensen Huang, Nvidia et le secteur de l’IA sous pression est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">093915192933a99bd36a32c6d6a28d8da8795f06</guid>
-      <pubDate>Tue, 17 Nov 2026 05:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>« Poutine veut démanteler l’architecture de sécurité européenne »</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/17/poutine-veut-demanteler-larchitecture-de-securite-europeenne/</link>
-      <description>[Le Grand Continent] En première ligne face à la menace russe, le secrétaire général du ministère estonien de la Défense prend la parole L’article «&amp;#160;Poutine veut démanteler l’architecture de sécurité européenne&amp;#160;» est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">3cf64459a68880adc46fd40042d15695c44fabf3</guid>
-      <pubDate>Tue, 17 Nov 2026 05:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Des siècles avant TikTok, ce best-seller de 1579 offrait aux lecteurs leur dose quotidienne de « brain rot »</title>
-      <link>https://theconversation.com/des-siecles-avant-tiktok-ce-best-seller-de-1579-offrait-aux-lecteurs-leur-dose-quotidienne-de-brain-rot-296317</link>
-      <description>[The Conversation FR - Histoire] Au XVIᵉ&amp;nbsp;siècle, les astuces pratiques livrées en quelques mots passionnaient déjà les foules.</description>
-      <category>The Conversation FR - Histoire</category>
-      <guid isPermaLink="false">a1ab45bf5ce62b1d42aaafb423fe2196c315c5b6</guid>
-      <pubDate>Mon, 16 Nov 2026 14:22:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Le droit international s’est-il tu face aux canons ?</title>
-      <link>https://theconversation.com/le-droit-international-sest-il-tu-face-aux-canons-295697</link>
-      <description>[The Conversation FR - International] Face aux conflits, le droit international est moins menacé par ses violations que par le mépris croissant des États qui ne cherchent même plus à les justifier.</description>
-      <category>The Conversation FR - International</category>
-      <guid isPermaLink="false">fee65a97c3e5867a3ff930766db19cd498a66f62</guid>
-      <pubDate>Mon, 16 Nov 2026 14:21:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Les forces yéménites se sont retirées du détroit de Bab el-Mandeb</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/16/les-forces-yemenites-se-sont-retirees-du-detroit-de-bab-el-mandeb/</link>
-      <description>[Le Grand Continent] Les Houthis se trouvent à 90 kilomètres d’Aden L’article Les forces yéménites se sont retirées du détroit de Bab el-Mandeb est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">2cc24689d81664f040d7374e2d09a62caacffb7e</guid>
-      <pubDate>Mon, 16 Nov 2026 18:08:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>La chanson phare de Noël de Mariah Carey est déjà dans le top 10 mondial</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/16/la-chanson-phare-de-noel-de-mariah-carey-est-deja-dans-le-top-10-mondial/</link>
-      <description>[Le Grand Continent] All I Want for Christmas Is You était la 6e musique la plus écoutée au monde sur Spotify dimanche 15 novembre L’article La chanson phare de Noël de Mariah Carey est déjà dans le top 10 mondial est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">409180e82b92b38fdca4851ea2ecc7036583eff8</guid>
-      <pubDate>Mon, 16 Nov 2026 17:54:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pour se défendre face aux drones russes, Kiev déploie un « dôme de guerre électronique »</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/16/pour-se-defendre-face-aux-drones-russes-kiev-deploie-un-dome-de-guerre-electronique/</link>
-      <description>[Le Grand Continent] Des brouilleurs ont été installés sur plusieurs centaines de sites dans la capitale ukrainienne L’article Pour se défendre face aux drones russes, Kiev déploie un «&amp;#160;dôme de guerre électronique&amp;#160;» est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">c135e4f0b07d740514743661bbfe1d117a83b951</guid>
-      <pubDate>Mon, 16 Nov 2026 11:51:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
