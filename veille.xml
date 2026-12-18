@@ -6,7 +6,95 @@
     <atom:link href="https://loicschreiber.github.io/veille/veille.xml" rel="self" type="application/rss+xml"/>
     <description>Flux agrégé de 6 sources de veille.</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:35:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:34:00 +0000</lastBuildDate>
+    <item>
+      <title>« Gator bait » : le cri des supporters de l’Université de Floride et son passé raciste</title>
+      <link>https://theconversation.com/gator-bait-le-cri-des-supporters-de-luniversite-de-floride-et-son-passe-raciste-297912</link>
+      <description>[The Conversation FR - Histoire] Aux États-Unis, l’université de Floride a rétabli «&amp;nbsp;Gator bait&amp;nbsp;», un cri de supporters de football américain interdit en 2020. Ce chant reprend une insulte raciste qui présentait les Noirs, surtout les enfants, comme des proies pour alligators.</description>
+      <category>The Conversation FR - Histoire</category>
+      <guid isPermaLink="false">3531a6b42e79cbd1fd05e6195ed5647f030ebdc0</guid>
+      <pubDate>Fri, 18 Dec 2026 13:04:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Dans l’histoire de la Grande-Bretagne, l’humour a été une précieuse ressource contre l’adversité</title>
+      <link>https://theconversation.com/dans-lhistoire-de-la-grande-bretagne-lhumour-a-ete-une-precieuse-ressource-contre-ladversite-297911</link>
+      <description>[The Conversation FR - Histoire] Sous la Restauration, à l’époque victorienne, pendant les guerres mondiales ou au moment du Brexit&amp;nbsp;: les Britanniques ont de la ressource quand il s’agit de rire de l’adversité.</description>
+      <category>The Conversation FR - Histoire</category>
+      <guid isPermaLink="false">55ba352c21c1a29fe6d8eaae023013c8d93333dd</guid>
+      <pubDate>Fri, 18 Dec 2026 12:15:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>À l’université, apprendre à repérer les textes écrits par IA (et en faire un atout pour progresser en langues)</title>
+      <link>https://theconversation.com/a-luniversite-apprendre-a-reperer-les-textes-ecrits-par-ia-et-en-faire-un-atout-pour-progresser-en-langues-297177</link>
+      <description>[The Conversation FR - Éducation] Le marquage numérique des contenus générés par IA peut-il endiguer les usages non éthiques de ces outils dans les formations&amp;nbsp;? La réflexion stylistique n’ouvre-t-elle pas d’autres pistes pédagogiques&amp;nbsp;?</description>
+      <category>The Conversation FR - Éducation</category>
+      <guid isPermaLink="false">39be8819d4c49294f8894cf7f835c30eebfec1a8</guid>
+      <pubDate>Fri, 18 Dec 2026 12:24:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Manifestations étudiantes et lycéennes : Une jeunesse qui refuse de vivre à l’étroit</title>
+      <link>https://theconversation.com/manifestations-etudiantes-et-lyceennes-une-jeunesse-qui-refuse-de-vivre-a-letroit-298958</link>
+      <description>[The Conversation FR - Éducation] Que peut bien espérer un pouvoir qui en vient à matraquer des lycéens déguisés en dinosaures&amp;nbsp;? En s’amusant de ce qui prétend les impressionner, les jeunes rendent perceptible la pauvreté d’un quotidien par les exigences du sérieux et de l’utile.</description>
+      <category>The Conversation FR - Éducation</category>
+      <guid isPermaLink="false">25dc9142661487efa8fb39c95c8c16c09d6f447b</guid>
+      <pubDate>Thu, 17 Dec 2026 15:48:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>France-Italie : les limites des alliances partisanes</title>
+      <link>https://theconversation.com/france-italie-les-limites-des-alliances-partisanes-299203</link>
+      <description>[The Conversation FR - International] La récente rencontre Le&amp;nbsp;Pen-Meloni ravive le mythe de l’union latine, mais l’histoire montre que, entre partis français et italiens du même camp, les rivalités nationales imposent des limites aux convergences politiques.</description>
+      <category>The Conversation FR - International</category>
+      <guid isPermaLink="false">d39120f928109510a4f2ca33f8fbf9c591a79e61</guid>
+      <pubDate>Fri, 18 Dec 2026 13:05:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ONU : la bataille pour la succession d’Antonio Guterres sur fond de crise du multilatéralisme</title>
+      <link>https://theconversation.com/onu-la-bataille-pour-la-succession-dantonio-guterres-sur-fond-de-crise-du-multilateralisme-299153</link>
+      <description>[The Conversation FR - International] Nous en sommes à dix&amp;nbsp;tours de scrutin, et deux&amp;nbsp;candidates se dégagent pour succéder à Antonio Guterres, mais cet interminable processus en dit long sur les blocages de l’Organisation des Nations unies.</description>
+      <category>The Conversation FR - International</category>
+      <guid isPermaLink="false">4ac4e6df800fde47b2944525f4627180d6548df5</guid>
+      <pubDate>Thu, 17 Dec 2026 15:43:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>De la terre ferme à la Lune : l’essor des activités en mer et dans l’espace</title>
+      <link>https://theconversation.com/de-la-terre-ferme-a-la-lune-lessor-des-activites-en-mer-et-dans-lespace-294824</link>
+      <description>[The Conversation FR - International] Le travail en mer ne cesse de s’intensifier et les satellites sont devenus indispensables. Cette dépendance croissante à des activités menées ailleurs que sur la terre ferme pourrait bouleverser nos économies.</description>
+      <category>The Conversation FR - International</category>
+      <guid isPermaLink="false">9ae79bb8504788d8d52ac8dcc9515f6a5f76f752</guid>
+      <pubDate>Thu, 17 Dec 2026 15:43:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Les sabotages d’infrastructures clefs se multiplient en Europe</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/18/les-sabotages-dinfrastructures-clefs-se-multiplient-en-europe/</link>
+      <description>[Le Grand Continent] Du 12 au 18 décembre, la revue a recensé 24 actions hostiles contre l'Europe L’article Les sabotages d&amp;rsquo;infrastructures clefs se multiplient en Europe est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">d77538a46bdfdfd7bca01f2786a7473ff472c7e3</guid>
+      <pubDate>Fri, 18 Dec 2026 13:10:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Comment Raphaël Glucksmann veut présider la France. Entretien exclusif</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/</link>
+      <description>[Le Grand Continent] La vision du droit du candidat du Parti socialiste et de Place publique L’article Comment Raphaël Glucksmann veut présider la France. Entretien exclusif est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">5b120275fe5079b4e18d8a1b5a4612a7953d8b73</guid>
+      <pubDate>Fri, 18 Dec 2026 06:55:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Le choix des futurs billets en euros révèle un surprenant contraste Nord-Sud</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/18/le-choix-des-futurs-billets-en-euros-revele-un-surprenant-contraste-nord-sud/</link>
+      <description>[Le Grand Continent] Les pays qui abritent le plus d'espèces d'oiseaux sont ceux qui les ont le moins plébiscités sur leurs billets L’article Le choix des futurs billets en euros révèle un surprenant contraste Nord-Sud est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">89045d375352f46db7dab4045e5af901e2bb4728</guid>
+      <pubDate>Fri, 18 Dec 2026 05:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Économie russe : Moscou est-il en train de tomber dans le piège de la dette ?</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/17/economie-russe-moscou-est-il-en-train-de-tomber-dans-le-piege-de-la-dette/</link>
+      <description>[Le Grand Continent] Pour la première fois depuis 2020, la dette russe devrait dépasser en 2026 les recettes du budget fédéral L’article Économie russe&amp;#160;: Moscou est-il en train de tomber dans le piège de la dette&amp;#160;? est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">097e056801cb57eae3a1d09a9d8a8b6103c0a0c3</guid>
+      <pubDate>Thu, 17 Dec 2026 16:41:00 +0000</pubDate>
+    </item>
     <item>
       <title>Pour la première fois depuis 1959, les États-Unis sont devenus le principal partenaire commercial de Cuba</title>
       <link>https://legrandcontinent.eu/fr/2026/12/17/pour-la-premiere-fois-depuis-1959-les-etats-unis-sont-devenus-le-principal-partenaire-commercial-de-cuba/</link>
@@ -1518,94 +1606,6 @@
       <category>Le Grand Continent</category>
       <guid isPermaLink="false">00e93aaecd7ee1cd6ca4d46bd1ba0117b2078e2d</guid>
       <pubDate>Mon, 23 Nov 2026 05:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>La France dans la nouvelle ère de la puissance aérienne</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/23/la-france-dans-la-nouvelle-ere-de-la-puissance-aerienne/</link>
-      <description>[Le Grand Continent] Entretien fleuve avec le chef d’état-major de l’armée de l’Air et de l’Espace L’article La France dans la nouvelle ère de la puissance aérienne est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">3d0e04a951fc2b6fb23dda41377d4febf1f9abfa</guid>
-      <pubDate>Mon, 23 Nov 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>En Espagne, Vox est aux portes du pouvoir</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/22/en-espagne-vox-est-aux-portes-du-pouvoir/</link>
-      <description>[Le Grand Continent] À une semaine du vote, un sondage exclusif Cluster 17 projette une majorité absolue à la coalition de la droite et de l’extrême droite L’article En Espagne, Vox est aux portes du pouvoir est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">c0d560bd9587de08c77df7f47f208c12ad70c0d2</guid>
-      <pubDate>Sun, 22 Nov 2026 05:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Bien-être étudiant : le temps passé avec des amis compte plus que le sport ou le sommeil</title>
-      <link>https://theconversation.com/bien-etre-etudiant-le-temps-passe-avec-des-amis-compte-plus-que-le-sport-ou-le-sommeil-295714</link>
-      <description>[The Conversation FR - Éducation] Aux États-Unis et au Canada, une étude auprès de près de 80&amp;nbsp;000&amp;nbsp;étudiants montre que le temps passé avec des amis prédit mieux leur bien-être que le sport, le sommeil ou le fait d’éviter l’alcool.</description>
-      <category>The Conversation FR - Éducation</category>
-      <guid isPermaLink="false">ec7b1c0a9b4868149133c44e546f0ac4726f8477</guid>
-      <pubDate>Sat, 21 Nov 2026 08:32:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>À Antalya, une COP de « mise en œuvre », mais pourquoi et pour qui ? Le Nord ou le Sud ?</title>
-      <link>https://theconversation.com/a-antalya-une-cop-de-mise-en-oeuvre-mais-pourquoi-et-pour-qui-le-nord-ou-le-sud-297072</link>
-      <description>[The Conversation FR - International] Dans les faits, deux&amp;nbsp;points de blocage (financement climatique Nord-Sud et sortie des énergies fossiles) ont de nouveau concentré l’essentiel des blocages.</description>
-      <category>The Conversation FR - International</category>
-      <guid isPermaLink="false">4376d66ec7afdd3dbe756640f5fe8be6ea9c798a</guid>
-      <pubDate>Sat, 21 Nov 2026 08:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>La Russie peut-elle survivre à Poutine ?</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/21/la-russie-peut-elle-survivre-a-poutine/</link>
-      <description>[Le Grand Continent] Entretien fleuve avec l’ancien vice-ministre des Finances de la Fédération de Russie L’article La Russie peut-elle survivre à Poutine&amp;#160;? est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">efe317d4b8ecbd50314241a05ab7ebb6c623b638</guid>
-      <pubDate>Sat, 21 Nov 2026 16:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>La Chine vise 100 milliards d’arbres plantés d’ici 2050</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/21/la-chine-veut-planter-100-milliards-darbres-dici-2050/</link>
-      <description>[Le Grand Continent] En Chine, plus d’un tiers des forêts ne sont pas d’origine naturelle L’article La Chine vise 100 milliards d&amp;rsquo;arbres plantés d&amp;rsquo;ici 2050 est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">d15c12f537c7f1d19964875fecae611ad60da84c</guid>
-      <pubDate>Sat, 21 Nov 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Xi Jinping a-t-il rendu son pouvoir éternel ?</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/20/xi-jinping-a-t-il-rendu-son-pouvoireternel/</link>
-      <description>[Le Grand Continent] Le texte intégral de la résolution qui prépare la prochaine phase du Parti communiste chinois L’article Xi Jinping a-t-il rendu son pouvoir éternel&amp;#160;? est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">9fa31410c23b05d1c9332693ee4f2302a1cf25f4</guid>
-      <pubDate>Fri, 20 Nov 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Trump, Poutine et Xi : un sommet « historique » sans résultats concrets</title>
-      <link>https://theconversation.com/trump-poutine-et-xi-un-sommet-historique-sans-resultats-concrets-297194</link>
-      <description>[The Conversation FR - International] La rencontre n’a pas abouti à grand-chose, mais laissera dans les esprits plusieurs images marquantes.</description>
-      <category>The Conversation FR - International</category>
-      <guid isPermaLink="false">82792df1aeb1a971f4628e52238a53a11a9594ca</guid>
-      <pubDate>Fri, 20 Nov 2026 13:18:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Missiles russes en Pologne : les actions hostiles contre l’Europe ont plus que doublé depuis octobre</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/20/missiles-russes-en-pologne-les-actions-hostiles-contre-leurope-ont-plus-que-double-depuis-octobre/</link>
-      <description>[Le Grand Continent] Du 14 au 20 novembre, la revue a recensé 22 actions hostiles contre l’Europe, dont 10 attribuées à la Russie ou soupçonnées de l’être L’article Missiles russes en Pologne&amp;#160;: les actions hostiles contre l’Europe ont plus que doublé depuis octobre est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">7f718fb520edb6bd041c5c29678e6b780e50e7b2</guid>
-      <pubDate>Fri, 20 Nov 2026 16:49:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Après l’introduction en bourse, les fondateurs et employés d’Anthropic sont plus riches que 57 pays réunis</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/20/apres-lintroduction-en-bourse-les-fondateurs-et-employes-danthropic-sont-plus-riches-que-57-pays-reunis/</link>
-      <description>[Le Grand Continent] Les sept cofondateurs sont aux portes du club des 100 plus grandes fortunes du monde L’article Après l’introduction en bourse, les fondateurs et employés d’Anthropic sont plus riches que 57 pays réunis est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">c7c8f625a86a07f68c5472b8c7d39e59a7159d9e</guid>
-      <pubDate>Fri, 20 Nov 2026 12:59:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Le Moyen-Orient pris en étau entre l’Iran et Israël</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/20/le-moyen-orient-pris-en-etau-entre-liran-et-israel/</link>
-      <description>[Le Grand Continent] La guerre contre Téhéran est le paroxysme d’un affrontement qui a basculé dans la violence il y a quarante ans L’article Le Moyen-Orient pris en étau entre l’Iran et Israël est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">baa8778775f747693f645d470eea3eaf3396a7bb</guid>
-      <pubDate>Fri, 20 Nov 2026 06:54:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
