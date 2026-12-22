@@ -6,7 +6,47 @@
     <atom:link href="https://loicschreiber.github.io/veille/veille.xml" rel="self" type="application/rss+xml"/>
     <description>Flux agrégé de 6 sources de veille.</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 21 Dec 2026 18:34:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:27:00 +0000</lastBuildDate>
+    <item>
+      <title>Les papes et le capitalisme : une critique plus ancienne qu’on ne le croit</title>
+      <link>https://theconversation.com/les-papes-et-le-capitalisme-une-critique-plus-ancienne-quon-ne-le-croit-299039</link>
+      <description>[The Conversation FR - Histoire] De Léon&amp;nbsp;XIII à Léon&amp;nbsp;XIV, les papes se méfient du capitalisme depuis plus d’un siècle. Retour sur une critique longtemps restée discrète.</description>
+      <category>The Conversation FR - Histoire</category>
+      <guid isPermaLink="false">2b6c3e9fa031306ef8c5a0503e29704955b20384</guid>
+      <pubDate>Tue, 22 Dec 2026 14:42:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Armes dans l’espace : le tabou est-il en train de tomber ?</title>
+      <link>https://theconversation.com/armes-dans-lespace-le-tabou-est-il-en-train-de-tomber-299116</link>
+      <description>[The Conversation FR - International] L’arsenalisation de l’espace progresse, révélant les limites du droit spatial et les risques d’une nouvelle course aux armements entre grandes puissances.</description>
+      <category>The Conversation FR - International</category>
+      <guid isPermaLink="false">49ce397861e2ce9caf15cc8a3221e16f1535bdf2</guid>
+      <pubDate>Tue, 22 Dec 2026 14:42:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Avec le MATCH Act, les États-Unis s’attaquent au principal levier de puissance technologique de l’Europe</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/22/avec-le-match-act-les-etats-unis-sattaquent-au-principal-levier-de-puissance-technologique-de-leurope/</link>
+      <description>[Le Grand Continent] Le Congrès américain veut contrôler les ventes d'ASML à la Chine L’article Avec le MATCH Act, les États-Unis s’attaquent au principal levier de puissance technologique de l’Europe est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">da772110ba2fb7a1b0327a68617318580ad07100</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Face aux difficultés de l’économie russe, le régime de Poutine coupe les indemnités des soldats morts au front</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/22/face-aux-difficultes-de-leconomie-russe-le-regime-de-poutine-coupe-les-indemnites-des-soldats-morts-au-front/</link>
+      <description>[Le Grand Continent] Plus d’un quart des régions russes réduisent les aides aux vétérans de la guerre en Ukraine et à leurs familles L’article Face aux difficultés de l’économie russe, le régime de Poutine coupe les indemnités des soldats morts au front est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">5ae7271d17a740c7990de74a898f9c73269060b2</guid>
+      <pubDate>Tue, 22 Dec 2026 05:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Comment Jean-Luc Mélenchon veut présider la France. Entretien exclusif</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/</link>
+      <description>[Le Grand Continent] Peut-on changer de République sans sortir du droit&amp;#160;? L’article Comment Jean-Luc Mélenchon veut présider la France. Entretien exclusif est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">f6aca0977d76dc055a879d25870bfb22b9db4cc3</guid>
+      <pubDate>Mon, 21 Dec 2026 18:55:00 +0000</pubDate>
+    </item>
     <item>
       <title>Le moteur solaire inventé à Bombay par William Adams, trop subversif pour l’Empire britannique</title>
       <link>https://theconversation.com/le-moteur-solaire-invente-a-bombay-par-william-adams-trop-subversif-pour-lempire-britannique-298027</link>
@@ -1566,46 +1606,6 @@
       <category>Le Grand Continent</category>
       <guid isPermaLink="false">d396989186bc25dd4f6437fbcef0f8e36d8807e9</guid>
       <pubDate>Thu, 26 Nov 2026 05:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Le dilemme de Singapour</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/26/le-dilemme-de-singapour/</link>
-      <description>[Le Grand Continent] Entre la Chine et les États-Unis, est-il encore possible de ne pas choisir&amp;#160;? L’article Le dilemme de Singapour est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">eed03a077eb18fb37cb336e8c2aba8bd1f2cd605</guid>
-      <pubDate>Thu, 26 Nov 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>La loi cachée du capitalisme</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/25/la-loi-cachee-du-capitalisme/</link>
-      <description>[Le Grand Continent] Derrière les grandes mutations de l’ordre économique mondial se trouvent systématiquement des ruptures énergétiques L’article La loi cachée du capitalisme est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">f505863172611c23633d244e87ed1159e61288c1</guid>
-      <pubDate>Wed, 25 Nov 2026 19:34:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>L’accord signé entre l’Australie et les Îles Salomon marque un revers pour Pékin</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/25/laccord-signe-entre-laustralie-et-les-iles-salomon-marque-un-revers-pour-pekin/</link>
-      <description>[Le Grand Continent] Le texte prive la Chine de toute possibilité d'y installer une base militaire L’article L&amp;rsquo;accord signé entre l&amp;rsquo;Australie et les Îles Salomon marque un revers pour Pékin est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">944c71cc4bf31d7b4d9d9e6dc23d7d2986df5590</guid>
-      <pubDate>Wed, 25 Nov 2026 19:09:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Qui était Bérénice, antique souveraine juive à la réputation sulfureuse ?</title>
-      <link>https://theconversation.com/qui-etait-berenice-antique-souveraine-juive-a-la-reputation-sulfureuse-297433</link>
-      <description>[The Conversation FR - Histoire] Tandis que l’Opéra de Paris a choisi de présenter la reine Bérénice comme une princesse africaine dans «&amp;nbsp;la Clémence de Titus&amp;nbsp;», retour sur la vie de la vraie Bérénice, au 1ᵉʳ&amp;nbsp;siècle de notre ère.</description>
-      <category>The Conversation FR - Histoire</category>
-      <guid isPermaLink="false">91c9d4d3921a78102611df237987c7d0b29aa56a</guid>
-      <pubDate>Wed, 25 Nov 2026 16:12:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>De la promesse de rédemption au complotisme : les ressorts de la gouvernance autoritaire de Kaïs Saïed en Tunisie</title>
-      <link>https://theconversation.com/de-la-promesse-de-redemption-au-complotisme-les-ressorts-de-la-gouvernance-autoritaire-de-ka-s-sa-ed-en-tunisie-295695</link>
-      <description>[The Conversation FR - International] Le recours au complotisme permet à Kaïs Saïed de justifier la dérive autoritaire de son pouvoir.</description>
-      <category>The Conversation FR - International</category>
-      <guid isPermaLink="false">0de5093f2a521794c5bcfc8fe01ff95ffd1e439c</guid>
-      <pubDate>Wed, 25 Nov 2026 16:16:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
