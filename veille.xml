@@ -6,7 +6,71 @@
     <atom:link href="https://loicschreiber.github.io/veille/veille.xml" rel="self" type="application/rss+xml"/>
     <description>Flux agrégé de 6 sources de veille.</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 23 Dec 2026 16:15:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:06:00 +0000</lastBuildDate>
+    <item>
+      <title>Wallabies en Indonésie : pourquoi des humains les ont-ils transportés par mer il y a 42 000 ans ?</title>
+      <link>https://theconversation.com/wallabies-en-indonesie-pourquoi-des-humains-les-ont-ils-transportes-par-mer-il-y-a-42-000-ans-298758</link>
+      <description>[The Conversation FR - Histoire] Sur l’île de Fordata, dans l’est de l’Indonésie, des os de deux&amp;nbsp;espèces de wallabies, incapables d’y arriver seuls, indiquent que des humains les ont transportés vivants par mer, il y a environ 42&amp;nbsp;000&amp;nbsp;ans.</description>
+      <category>The Conversation FR - Histoire</category>
+      <guid isPermaLink="false">f01ab9a449c6d71574a26bf9191c77b4f0a8a35a</guid>
+      <pubDate>Thu, 24 Dec 2026 14:41:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Développement de l’enfant : le temps passé avec la mère, le père ou les deux parents ensemble a-t-il le même effet ?</title>
+      <link>https://theconversation.com/developpement-de-lenfant-le-temps-passe-avec-la-mere-le-pere-ou-les-deux-parents-ensemble-a-t-il-le-meme-effet-297863</link>
+      <description>[The Conversation FR - Éducation] Le temps passé avec la mère, le père ou les deux parents pourrait ne pas avoir les mêmes effets sur le développement de l’enfant. Une étude menée auprès de 3&amp;nbsp;000&amp;nbsp;enfants met en évidence ces différences.</description>
+      <category>The Conversation FR - Éducation</category>
+      <guid isPermaLink="false">10e63c9668f0e1bc82adbbbb5846cebcb9d5929d</guid>
+      <pubDate>Thu, 24 Dec 2026 15:01:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Avoir des amis et se connaître soi-même : les clés d’une vie épanouie selon la philosophie d’Aristote</title>
+      <link>https://theconversation.com/avoir-des-amis-et-se-connaitre-soi-meme-les-cles-dune-vie-epanouie-selon-la-philosophie-daristote-298021</link>
+      <description>[The Conversation FR - Éducation] Cela peut sembler paradoxal, mais c’est en ayant de bons amis qu’on peut parfois vraiment se comprendre soi-même, comme le suggère la philosophie d’Aristote.</description>
+      <category>The Conversation FR - Éducation</category>
+      <guid isPermaLink="false">5108ed1d59eb91c1e21ab3f35cdb30f99964c967</guid>
+      <pubDate>Thu, 24 Dec 2026 14:40:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Femmes d’Iran : l’inégalité dans la vie… et devant la peine de mort</title>
+      <link>https://theconversation.com/femmes-diran-linegalite-dans-la-vie-et-devant-la-peine-de-mort-299202</link>
+      <description>[The Conversation FR - International] En Iran, les femmes condamnées à mort et exécutées révèlent les inégalités sociales, familiales et juridiques qui les privent parfois jusqu’à leur droit à la vie.</description>
+      <category>The Conversation FR - International</category>
+      <guid isPermaLink="false">656eef96a46fd9649f7814e1f4e0fd460a23b8c8</guid>
+      <pubDate>Thu, 24 Dec 2026 15:04:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Élection présidentielle 2027 : un guide pratique pour les repas de Noël</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/24/election-presidentielle-2027-un-guide-pratique-pour-les-repas-de-noel/</link>
+      <description>[Le Grand Continent] Un kit tiré de nos entretiens et données pour traverser le Noël le plus politique de la décennie L’article Élection présidentielle 2027&amp;#160;: un guide pratique pour les repas de Noël est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">dc0484c6fb4e1f996919e447e4efbff85a9144c6</guid>
+      <pubDate>Thu, 24 Dec 2026 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ce soir, à Kyiv, on fête Noël en Europe</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/24/ce-soir-a-kyiv-on-fete-noel-en-europe/</link>
+      <description>[Le Grand Continent] Une conversation avec le maire de Kyiv sur la guerre de Poutine, la paix et une histoire européenne qui s’écrit déjà en commun L’article Ce soir, à Kyiv, on fête Noël en Europe est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">9b208cc0cdad8abbb1a9be7ac72e946cc2724bfb</guid>
+      <pubDate>Thu, 24 Dec 2026 11:28:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>En Belgique, le piège trumpiste se referme sur l’extrême droite</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/24/en-belgique-le-piege-trumpiste-se-referme-sur-lextreme-droite/</link>
+      <description>[Le Grand Continent] Les données clefs de la crise déclenchée hier par l’ambassadeur américain à Bruxelles L’article En Belgique, le piège trumpiste se referme sur l’extrême droite est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">2d2496f15dadc6d97ad97e0cf7f3c4b061eb9fd4</guid>
+      <pubDate>Thu, 24 Dec 2026 11:11:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pour négocier avec Poutine, les Ukrainiens font confiance à l’Europe, pas à Trump</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/24/pour-negocier-avec-poutine-les-ukrainiens-font-confiance-a-leurope-pas-a-trump/</link>
+      <description>[Le Grand Continent] Les données exclusives d’un sondage réalisé avec l'Institut international de sociologie de Kyiv L’article Pour négocier avec Poutine, les Ukrainiens font confiance à l&amp;rsquo;Europe, pas à Trump est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">de1026f3865a07b35798c8d17ca609a6eabb92d8</guid>
+      <pubDate>Thu, 24 Dec 2026 05:30:00 +0000</pubDate>
+    </item>
     <item>
       <title>Des compagnies pétrolières aux marques de biscuits : comment les publicitaires investissent les livres pour enfants depuis un siècle</title>
       <link>https://theconversation.com/des-compagnies-petrolieres-aux-marques-de-biscuits-comment-les-publicitaires-investissent-les-livres-pour-enfants-depuis-un-siecle-298556</link>
@@ -1542,70 +1606,6 @@
       <category>The Conversation FR - Éducation</category>
       <guid isPermaLink="false">6c783e2483c6cd8074d109bd97f98b02abbcb6dc</guid>
       <pubDate>Sat, 28 Nov 2026 07:42:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Le renforcement d’une base industrielle de technologie de défense européenne : l’angle mort des structures de financement</title>
-      <link>https://theconversation.com/le-renforcement-dune-base-industrielle-de-technologie-de-defense-europeenne-langle-mort-des-structures-de-financement-294200</link>
-      <description>[The Conversation FR - International] Pour retrouver une base industrielle de technologie de défense, il faut structurer un système de financement. C’est au moins aussi important que les enjeux de gouvernance des projets industriels.</description>
-      <category>The Conversation FR - International</category>
-      <guid isPermaLink="false">f60dca02cf6de02827c5d2af03bcb47638c6bbd3</guid>
-      <pubDate>Sat, 28 Nov 2026 07:39:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Que pense vraiment Vox ?</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/28/que-pense-vraiment-vox/</link>
-      <description>[Le Grand Continent] Nous avons rencontré l’intellectuel organique de l’extrême droite espagnole L’article Que pense vraiment Vox&amp;#160;? est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">f92c77ebf72a0b79f3f129660a7293670377915e</guid>
-      <pubDate>Sat, 28 Nov 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Conquérir par le bas : à Taïwan, la Chine plane sur les élections locales</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/28/conquerir-par-le-bas-a-taiwan-la-chine-plane-sur-les-elections-locales/</link>
-      <description>[Le Grand Continent] Les résultats du scrutin pourraient avoir une influence considérable sur l'élection présidentielle de 2028 L’article Conquérir par le bas&amp;#160;: à Taïwan, la Chine plane sur les élections locales est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">717f4e7018c0d14cc5d2d4d93ea20617628b3589</guid>
-      <pubDate>Sat, 28 Nov 2026 03:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Adam Smith, 250 ans après « la Richesse des nations » : ce que la main invisible a fini par nous faire oublier</title>
-      <link>https://theconversation.com/adam-smith-250-ans-apres-la-richesse-des-nations-ce-que-la-main-invisible-a-fini-par-nous-faire-oublier-296719</link>
-      <description>[The Conversation FR - Histoire] «&amp;nbsp;La Richesse des nations&amp;nbsp;» est une œuvre plus équilibrée que voudraient le faire croire ceux qui en font l’acte de naissance du libéralisme. Smith souhaite un équilibre des pouvoirs économiques et politiques.</description>
-      <category>The Conversation FR - Histoire</category>
-      <guid isPermaLink="false">94b60a1e49d8ea6ffafd5dade062e904a41de456</guid>
-      <pubDate>Mon, 23 Nov 2026 16:07:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pour Thomas Hobbes, la curiosité est le propre de l’homme et le ressort de toute innovation</title>
-      <link>https://theconversation.com/pour-thomas-hobbes-la-curiosite-est-le-propre-de-lhomme-et-le-ressort-de-toute-innovation-287011</link>
-      <description>[The Conversation FR - Histoire] Dans son célèbre ouvrage le « Léviathan », Thomas Hobbes (1588-1679) rappelle que la curiosité distingue l’humain de l’animal.</description>
-      <category>The Conversation FR - Histoire</category>
-      <guid isPermaLink="false">6872aafbbbd84b69559271289d7135eb17949111</guid>
-      <pubDate>Thu, 19 Nov 2026 15:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Salaire d’appoint, le « quart en moins » : l’économiste Rachel Silvera retrace un siècle d’inégalités salariales</title>
-      <link>https://theconversation.com/salaire-dappoint-le-quart-en-moins-leconomiste-rachel-silvera-retrace-un-siecle-dinegalites-salariales-295569</link>
-      <description>[The Conversation FR - Histoire] Dix&amp;nbsp;ans après la création du hashtag par le média «&amp;nbsp;Les Glorieuses&amp;nbsp;», l’économiste Rachel&amp;nbsp;Silvera remonte aux origines du «&amp;nbsp;salaire d’appoint&amp;nbsp;» dévolu aux femmes pendant des siècles.</description>
-      <category>The Conversation FR - Histoire</category>
-      <guid isPermaLink="false">11b3ec90efc67e3423c89e1805de0155562061d3</guid>
-      <pubDate>Sun, 08 Nov 2026 08:12:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hongrie, Serbie : pourquoi jouer l’Est contre l’Ouest pourrait ne plus rapporter aux petits États européens</title>
-      <link>https://theconversation.com/hongrie-serbie-pourquoi-jouer-lest-contre-louest-pourrait-ne-plus-rapporter-aux-petits-etats-europeens-297251</link>
-      <description>[The Conversation FR - International] En Hongrie puis en Serbie, les électeurs ont congédié des dirigeants qui misaient à la fois sur l’UE, sur Pékin et Moscou. Pour les petits États, jouer l’Est contre l’Ouest ne rapporte peut-être plus.</description>
-      <category>The Conversation FR - International</category>
-      <guid isPermaLink="false">77527b04b013cc759ca40a8ac40fcff232633b4b</guid>
-      <pubDate>Fri, 27 Nov 2026 09:17:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Une défaite de Sánchez en Espagne laisserait seulement deux dirigeants de gauche au Conseil européen</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/27/une-defaite-de-sanchez-en-espagne-laisserait-seulement-deux-dirigeants-de-gauche-au-conseil-europeen/</link>
-      <description>[Le Grand Continent] Le Parti populaire et Vox pourraient réunir suffisamment de sièges pour former une majorité L’article Une défaite de Sánchez en Espagne laisserait seulement deux dirigeants de gauche au Conseil européen est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">256fe671d501126da597de9639a3c5097a7c936c</guid>
-      <pubDate>Fri, 27 Nov 2026 18:26:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
