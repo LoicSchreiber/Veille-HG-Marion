@@ -6,7 +6,175 @@
     <atom:link href="https://loicschreiber.github.io/veille/veille.xml" rel="self" type="application/rss+xml"/>
     <description>Flux agrégé de 6 sources de veille.</description>
     <language>fr</language>
-    <lastBuildDate>Sun, 27 Dec 2026 15:50:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 19:43:00 +0000</lastBuildDate>
+    <item>
+      <title>Le roi Eadwig, une mère et sa fille au banquet de son couronnement : l’histoire d’un scandale sexuel médiéval</title>
+      <link>https://theconversation.com/le-roi-eadwig-une-mere-et-sa-fille-au-banquet-de-son-couronnement-lhistoire-dun-scandale-sexuel-medieval-298757</link>
+      <description>[The Conversation FR - Histoire] En 956, le jeune roi d’Angleterre Eadwig aurait quitté le banquet de son couronnement pour retrouver deux femmes. Ce récit, rédigé vers 995 dans une vie de saint, n’a presque certainement jamais eu lieu.</description>
+      <category>The Conversation FR - Histoire</category>
+      <guid isPermaLink="false">2d9e413fcbbdb48583975c79a27a95a7d057a118</guid>
+      <pubDate>Mon, 28 Dec 2026 12:29:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cuba : l’attaque de Trump n’est pas une surprise après des mois de pression économique et politique</title>
+      <link>https://theconversation.com/cuba-lattaque-de-trump-nest-pas-une-surprise-apres-des-mois-de-pression-economique-et-politique-299650</link>
+      <description>[The Conversation FR - International] À Cuba, Donald Trump a annoncé lundi une frappe de précision, présentée comme visant le programme offensif de drones et de missiles de l’île. Cette attaque intervient après des mois de blocus pétrolier états-unien.</description>
+      <category>The Conversation FR - International</category>
+      <guid isPermaLink="false">25b502ba97c49dbac6d49415c1488a4648d6d988</guid>
+      <pubDate>Mon, 28 Dec 2026 14:01:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pourquoi les États-Unis ont-ils attaqué Cuba, et que pourrait-il se passer ensuite ?</title>
+      <link>https://theconversation.com/pourquoi-les-etats-unis-ont-ils-attaque-cuba-et-que-pourrait-il-se-passer-ensuite-299645</link>
+      <description>[The Conversation FR - International] Les États-Unis ont lancé des frappes militaires contre Cuba, visant selon eux des installations de drones et de missiles à La Havane. De nombreux analystes soupçonnent que cela pourrait n’être que le début de l’action militaire états-unienne.</description>
+      <category>The Conversation FR - International</category>
+      <guid isPermaLink="false">c5e28b2bbbc744445ce770d7e22d0f36225d09d0</guid>
+      <pubDate>Mon, 28 Dec 2026 12:48:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Élections en Europe : comment les cyberattaques et la désinformation fragilisent la confiance dans le processus démocratique</title>
+      <link>https://theconversation.com/elections-en-europe-comment-les-cyberattaques-et-la-desinformation-fragilisent-la-confiance-dans-le-processus-democratique-298671</link>
+      <description>[The Conversation FR - International] Les élections législatives en Espagne ont été accompagnées de diverses opérations visant à semer le doute sur les résultats et à fragiliser les institutions.</description>
+      <category>The Conversation FR - International</category>
+      <guid isPermaLink="false">a228617e7c78bd66e1fcfc09aaf37f179c782e44</guid>
+      <pubDate>Mon, 28 Dec 2026 12:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Après cinq semaines de baisse, les chances de victoire de Marine Le Pen remontent légèrement</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/28/apres-cinq-semaines-de-baisse-les-chances-de-victoire-de-marine-le-pen-remontent-legerement/</link>
+      <description>[Le Grand Continent] Selon notre modèle, près de deux tiers des scénarios de défaite de la candidate du RN passent par un duel avec David Lisnard L’article Après cinq semaines de baisse, les chances de victoire de Marine Le Pen remontent légèrement est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">e6cea73a437c760c537f272cd43fe6799fed0b2f</guid>
+      <pubDate>Mon, 28 Dec 2026 11:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Les États-Unis de Donald Trump viennent d’attaquer Cuba</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/28/les-etats-unis-de-donald-trump-viennent-dattaquer-cuba/</link>
+      <description>[Le Grand Continent] Est-ce une opération limitée ou le début d’une nouvelle guerre&amp;#160;? L’article Les États-Unis de Donald Trump viennent d’attaquer Cuba est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">fa71cb3d6a0ecb67be7b68bb2a009cc8a86c4565</guid>
+      <pubDate>Mon, 28 Dec 2026 07:51:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>L’armée américaine a un problème beaucoup plus grave qu’on ne le pense</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/28/larmee-americaine-a-un-probleme-beaucoup-plus-grave-quon-ne-le-pense/</link>
+      <description>[Le Grand Continent] Une lecture à chaud des résultats du rapport secret de la RAND Corporation sur la guerre en Iran L’article L’armée américaine a un problème beaucoup plus grave qu’on ne le pense est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">60ef60ecc62d36ee5fe089a2e40adf577b145802</guid>
+      <pubDate>Mon, 28 Dec 2026 05:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Comment David Lisnard veut présider la France. Entretien exclusif</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/</link>
+      <description>[Le Grand Continent] Pour le dernier épisode de notre série d'entretiens présidentiels, nous avons longuement interrogé le maire de Cannes, candidat de Nouvelle Énergie L’article Comment David Lisnard veut présider la France. Entretien exclusif est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">40ecb77e7fde89f31f7b7f2df8d0370414624103</guid>
+      <pubDate>Mon, 28 Dec 2026 05:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>De quoi Bukele libère-t-il Haïti ?</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/27/de-quoi-bukele-libere-t-il-haiti/</link>
+      <description>[Le Grand Continent] Le paradoxe du libérateur illibéral et l’avenir de la démocratie L’article De quoi Bukele libère-t-il Haïti&amp;#160;? est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">594fcf021afa524f10e2a523e366060cc4144cc8</guid>
+      <pubDate>Sun, 27 Dec 2026 18:04:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Six élections présidentielles en Afrique en 2027</title>
+      <link>https://geoconfluences.ens-lyon.fr/actualites/veille/liens/6-elections-presidentielles-en-afrique-en-2027</link>
+      <description>[OpenEdition - Géoconfluences] Le site &quot;LAM en cartes&quot; du laboratoire LAM (Les Afriques dans le Monde) propose une veille permanente sur les élections du continent africain, réalisant pour chacune une série de cartes et d’interprétation sur les résultats. En 2027, six élections présidentielles devraient avoir lieu, en attendant le retour de l’ordre constitutionnel au Sahel.</description>
+      <category>OpenEdition - Géoconfluences</category>
+      <guid isPermaLink="false">216542ecdbaac395f0a7c99da0999d4e9886bfc8</guid>
+      <pubDate>Thu, 17 Dec 2026 13:25:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Les mots de Géoconfluences en 2026</title>
+      <link>https://geoconfluences.ens-lyon.fr/actualites/veille/breves/mots-glossaire-2026</link>
+      <description>[OpenEdition - Géoconfluences] 94 nouveaux mots ou expressions sont entrés dans le glossaire de Géoconfluences en 2026, qui contient désormais 1795 entrées. Le mot de l’année est &quot;État de droit&quot;.</description>
+      <category>OpenEdition - Géoconfluences</category>
+      <guid isPermaLink="false">34062d3cda40b3fff25dcf2ff9d30bee6ac0bfb6</guid>
+      <pubDate>Thu, 17 Dec 2026 10:10:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Parutions papier en géographie — automne 2026</title>
+      <link>https://geoconfluences.ens-lyon.fr/actualites/veille/parutions/parutions-papier-en-geographie-automne-2026</link>
+      <description>[OpenEdition - Géoconfluences] Parmi les thèmes abordés dans les livres en français parus cet automne : alimentation, animaux fabuleux, climat, forêts, nuit, villes, rue, transition, Afrique, Bruxelles, Mali, Vietnam, Monde...</description>
+      <category>OpenEdition - Géoconfluences</category>
+      <guid isPermaLink="false">7a553a875bdf234c540dc6334b555c8d47ee717b</guid>
+      <pubDate>Tue, 15 Dec 2026 15:05:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>La remontée de l’extrême droite aux élections législatives en Espagne, un tournant pour l’Europe et le rapport à l’Histoire ?</title>
+      <link>https://geoconfluences.ens-lyon.fr/actualites/veille/breves/la-remontee-de-l-extreme-droite-aux-elections-legislatives-en-espagne</link>
+      <description>[OpenEdition - Géoconfluences] Au terme des élections législatives anticipées convoquées par le Premier Ministre socialiste Pedro Sanchez, le parti d’extrême droite Vox et le Parti populaire (de droite) ont obtenu, s’ils s’allient, une majorité parlementaire. Formation libérale en économie, nationaliste et ultra-conservatrice sur les questions sociales, Vox porte un programme fondé sur la défense de l’identité espagnole et le rejet de l’immigration.</description>
+      <category>OpenEdition - Géoconfluences</category>
+      <guid isPermaLink="false">7dc065fe69c788e4f45ceeba785ff8dc73cf2f22</guid>
+      <pubDate>Mon, 14 Dec 2026 14:40:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>L'Europe et le désordre mondial actuel</title>
+      <link>https://geoconfluences.ens-lyon.fr/actualites/ageoda/leurope-et-le-desordre-mondial-actuel</link>
+      <description>[OpenEdition - Géoconfluences] Café géo</description>
+      <category>OpenEdition - Géoconfluences</category>
+      <guid isPermaLink="false">a2d31e85f977cc469fdcb1917dc2f72157a6126f</guid>
+      <pubDate>Mon, 14 Dec 2026 09:09:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Étude de cas. La faune d’une métropole mondiale : les animaux à Melbourne</title>
+      <link>https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/changement-global/geographie-des-animaux/la-faune-d-une-metropole-mondiale-les-animaux-a-melbourne</link>
+      <description>[OpenEdition - Géoconfluences] Melbourne est une métropole mondiale en forte croissance, où les humains cohabitent avec une grande variété d’espèces animales, endémiques ou non. L'étalement urbain favorise les rencontres, qui peuvent être conflictuelles, tout en réduisant l’habitat des espèces sauvages. Les mesures de protection, variées, associent souvent conservation et valorisation de la nature dans l’image de la ville, alors que l’Australie est un contributeur majeur du changement climatique.</description>
+      <category>OpenEdition - Géoconfluences</category>
+      <guid isPermaLink="false">614d1cf487696acf4b0c8a938a446840635628fb</guid>
+      <pubDate>Fri, 11 Dec 2026 09:25:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sept nouvelles entrées de glossaire sur les mobilités</title>
+      <link>https://geoconfluences.ens-lyon.fr/actualites/veille/liens/sept-nouvelles-entrees-de-glossaire-sur-les-mobilites</link>
+      <description>[OpenEdition - Géoconfluences] Sept entrées rédigées par Raymond Woessner ont rejoint le glossaire de Géoconfluences en décembre 2026.</description>
+      <category>OpenEdition - Géoconfluences</category>
+      <guid isPermaLink="false">a954e284e6d57a52ea34442a2c9ea754fb59a38d</guid>
+      <pubDate>Wed, 09 Dec 2026 09:20:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Quels outils pour la cartographie numérique avec les élèves ?</title>
+      <link>https://geoconfluences.ens-lyon.fr/actualites/veille/revues-de-presse/outils-cartographie-numerique</link>
+      <description>[OpenEdition - Géoconfluences] Dernière mise à jour : décembre 2026. Publication initiale : décembre 2017</description>
+      <category>OpenEdition - Géoconfluences</category>
+      <guid isPermaLink="false">e6b11951cdcade4f9acc9163105ce116a9c7b40a</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Études de cas</title>
+      <link>https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/geographie-du-politique/etudes-de-cas</link>
+      <description>[OpenEdition - Géoconfluences]</description>
+      <category>OpenEdition - Géoconfluences</category>
+      <guid isPermaLink="false">83f32596442c4331dcc5c0d6f593db9df76ce119</guid>
+      <pubDate>Mon, 07 Dec 2026 14:27:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Du bois sous la glace. Que nous disent les arbres subfossiles d'origine glaciaire du climat Holocène ?</title>
+      <link>https://geoconfluences.ens-lyon.fr/actualites/ageoda/du-bois-sous-la-glace-que-nous-disent-les-arbres-subfossiles-dorigine-glaciaire-du-climat-holocene</link>
+      <description>[OpenEdition - Géoconfluences] Café géo</description>
+      <category>OpenEdition - Géoconfluences</category>
+      <guid isPermaLink="false">a0628102c72f47bb6516e1b0e49067bdb20f69cf</guid>
+      <pubDate>Mon, 07 Dec 2026 12:49:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Carte à la une. La frontière ressentie : ruptures et continuités entre Estonie et Russie à Narva</title>
+      <link>https://geoconfluences.ens-lyon.fr/informations-scientifiques/a-la-une/carte-a-la-une/la-frontiere-ressentie-ruptures-et-continuites-entre-estonie-et-russie-a-narva</link>
+      <description>[OpenEdition - Géoconfluences] Après un voyage en train et en bus à l'intérieur de l'Europe de Schengen, les auteurs racontent à la première personne le franchissement de la frontière externe de l'Union européenne, entre Estonie et Russie. Suite à l'invasion de l'Ukraine par la Russie, de nombreuses frontières ont fermé ou se sont durcies. Celle entre Narva et Ivangorod a retrouvé une matéralité présentée ici à travers une géographie du ressenti.</description>
+      <category>OpenEdition - Géoconfluences</category>
+      <guid isPermaLink="false">55dc34fd7bc887242871cf7f2340bc70c8a97280</guid>
+      <pubDate>Mon, 07 Dec 2026 07:55:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Le rapport 2026 sur les inégalités dans le monde</title>
+      <link>https://geoconfluences.ens-lyon.fr/actualites/veille/parutions/le-rapport-2026-sur-les-inegalites-dans-le-monde</link>
+      <description>[OpenEdition - Géoconfluences] Le rapport produit par le World Inequality Lab dresse depuis 2018 l’état des lieux des inégalités dans le monde. Depuis la première édition, les auteurs font le constat d’un accroissement des inégalités, principalement mesuré par la croissance démesurée des revenus des plus riches, comparativement à ceux de toutes les autres catégories. Ils recommandent notamment une taxation sur les plus hauts revenus.</description>
+      <category>OpenEdition - Géoconfluences</category>
+      <guid isPermaLink="false">131326d7f360e56360ed1fc1eb36915ce56b3c1d</guid>
+      <pubDate>Fri, 04 Dec 2026 12:55:00 +0000</pubDate>
+    </item>
     <item>
       <title>Une femme enterrée en France il y a 23 000 ans portait de l’ADN sibérien, signe de contacts à longue distance pendant la période glaciaire</title>
       <link>https://theconversation.com/une-femme-enterree-en-france-il-y-a-23-000-ans-portait-de-ladn-siberien-signe-de-contacts-a-longue-distance-pendant-la-periode-glaciaire-299633</link>
@@ -1438,174 +1606,6 @@
       <category>Le Grand Continent</category>
       <guid isPermaLink="false">4ac7e9005b9dc4fac3a4e90cf6773e36af1172f9</guid>
       <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Échec de la COP31 : un obstacle dans la lutte contre le changement climatique</title>
-      <link>https://geoconfluences.ens-lyon.fr/actualites/veille/breves/echec-de-la-cop-31-un-obstacle-dans-la-lutte-contre-le-changement-climatique</link>
-      <description>[OpenEdition - Géoconfluences] Après la COP30 organisée en 2025 à Belém (Brésil), la COP31, qui s’est tenue du 9 au 22 novembre à Antalya (Turquie), s’est clôturée sur un échec, en l’absence d’accord sur une déclaration finale commune malgré une prolongation de 48 heures. Ce bilan révèle les divergences de vue entre les différents États, et met en cause les futures négociations alors que les effets du changement climatique s’accélèrent et que les politiques mises en œuvre demeurent insuffisantes à le contenir.</description>
-      <category>OpenEdition - Géoconfluences</category>
-      <guid isPermaLink="false">a9251a5e1f018688a2e219a2e9368b6771cab5a0</guid>
-      <pubDate>Mon, 30 Nov 2026 10:45:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Oslo et Bergen en Norvège : du &quot;fjord port&quot; à la &quot;fjord city&quot;</title>
-      <link>https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/oceans-et-mondialisation/articles-scientifiques/oslo-et-bergen-en-norvege-du-fjord-port-a-la-fjord-city</link>
-      <description>[OpenEdition - Géoconfluences] Les fronts d’eau portuaires ont récemment évolué au gré des réaménagements urbains, un peu partout dans le Monde. Les fonctions maritimes d’Oslo et Bergen sont anciennes et variées (port de commerce, flotte marchande, industrie navale, services spécialisés). Elles se sont profondément transformées depuis les années 1980–90, grâce aux revenus tirés de l’extraction des énergies carbonées offshore. Il en résulte des adaptations spectaculaires, souvent citées en exemple dans les projets d’aménagemen</description>
-      <category>OpenEdition - Géoconfluences</category>
-      <guid isPermaLink="false">0a6f3e748e3155360336f1525f349be0da0c1bb5</guid>
-      <pubDate>Mon, 30 Nov 2026 09:10:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Formule 1, métropoles et mondialisation</title>
-      <link>https://geoconfluences.ens-lyon.fr/informations-scientifiques/articles/formule-1-metropoles-et-mondialisation</link>
-      <description>[OpenEdition - Géoconfluences] La Formule 1 illustre la mondialisation libérale : spectacle financiarisé, starisation des pilotes et marketing numérique. Les courses migrent vers l'Asie, le golfe Persique et les États-Unis, où métropoles et pétrodollars achètent prestige et soft power, tandis que l’Europe décroche, tout en conservant l’avantage de ses systèmes productifs de haute technologie. La F1 concentre les contradictions du monde : enclaves réservées aux riches, complaisance envers les dictatures, domination masculine p</description>
-      <category>OpenEdition - Géoconfluences</category>
-      <guid isPermaLink="false">a11c4bb3ddf81743c8dc56ffece35d50f67cebdb</guid>
-      <pubDate>Thu, 26 Nov 2026 09:55:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Penser la ville depuis les marges : justice spatiale et &quot;urbanisme de reconnaissance&quot; au Cameroun et au Sénégal</title>
-      <link>https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/de-villes-en-metropoles/articles-scientifiques/penser-la-ville-depuis-les-marges-justice-spatiale-et-urbanisme-de-reconnaissance-au-cameroun-et-au-senegal</link>
-      <description>[OpenEdition - Géoconfluences] Dans de nombreuses villes africaines, un profond décalage sépare la ville planifiée, héritée de l'urbanisme moderniste, de la ville vécue. À partir des cas de Douala et Dakar, cet article souligne les impasses de ces modèles, qui ignorent l'habitat informel et les pratiques habitantes, générant des inégalités de reconnaissance et de justice spatiale. Il propose la notion d'&quot;urbanisme de reconnaissance&quot;, à la fois nécessité politique et outil d'analyse géographique, pour valoriser les savoirs loc</description>
-      <category>OpenEdition - Géoconfluences</category>
-      <guid isPermaLink="false">a1e1e869ae075d60ab309258b0f2f62b518f1f56</guid>
-      <pubDate>Wed, 25 Nov 2026 09:05:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Le Futuroscope, un espace productif de l’innovation technologique</title>
-      <link>https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-regionaux/la-france-des-territoires-en-mutation/articles-scientifiques/le-futuroscope-un-espace-productif-de-l-innovation-technologique</link>
-      <description>[OpenEdition - Géoconfluences] Au nord de Poitiers, la création du Futuroscope dans les années 1980 est la conjonction d’une impulsion locale forte et des ambitions de l’État aménageur. Depuis, si le parc d’attractions a connu une fréquentation en montagnes russes, il a cristallisé un pôle technologique autour de la découverte scientifique et des technologies de l’information. Le technopôle du Futuroscope est aujourd’hui un espace productif important à l’échelle du grand Ouest français.</description>
-      <category>OpenEdition - Géoconfluences</category>
-      <guid isPermaLink="false">e0eba208a13c813e3414be2c511618cf8470d7f9</guid>
-      <pubDate>Mon, 23 Nov 2026 09:55:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Océans et mondialisation : introduction du dossier</title>
-      <link>https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/oceans-et-mondialisation/introduction</link>
-      <description>[OpenEdition - Géoconfluences] Page d'introduction au dossier &quot;Océans et mondialisation&quot;, un dossier ouvert en 2013 et régulièrement alimenté depuis.</description>
-      <category>OpenEdition - Géoconfluences</category>
-      <guid isPermaLink="false">48d36fd6549eb0064f9f4f4c5727f4e1a9ec4585</guid>
-      <pubDate>Fri, 20 Nov 2026 10:20:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Le XXe sommet de la Francophonie au Cambodge, l’occasion d’une réinvention de la francophonie ?</title>
-      <link>https://geoconfluences.ens-lyon.fr/actualites/veille/breves/le-20e-sommet-de-la-francophonie-au-cambodge</link>
-      <description>[OpenEdition - Géoconfluences] Le XXe sommet de la Francophonie s'est tenu à Phnom Penh, 30 ans après la création de l'OIF au Vietnam. Malgré ses quelque 400 millions de locuteurs, l'institution est fragilisée : concurrence de l'anglais et du chinois, accusations d'hégémonie française, départs africains et tensions géopolitiques internes. Pour rester attractive, elle doit respecter les souverainetés, ancrer le français dans le quotidien et l'économie numérique, et promouvoir une francophonie plurielle et multilatérale.</description>
-      <category>OpenEdition - Géoconfluences</category>
-      <guid isPermaLink="false">2169149c9c38bddb81b29d7abe796f13de4498a6</guid>
-      <pubDate>Fri, 20 Nov 2026 10:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Les espaces du tourisme et des loisirs : ressources sur Géoconfluences</title>
-      <link>https://geoconfluences.ens-lyon.fr/programmes/concours/anciens-prog-concours/ressources-tourisme-et-loisirs</link>
-      <description>[OpenEdition - Géoconfluences] Les ressources pour traiter la question &quot;Les espaces du tourisme et des loisirs&quot;.</description>
-      <category>OpenEdition - Géoconfluences</category>
-      <guid isPermaLink="false">62d87d7dea94771b2f115f2736807d226e4e7d40</guid>
-      <pubDate>Thu, 19 Nov 2026 10:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Floribec, une petite communauté touristique québécoise en Floride en déclin</title>
-      <link>https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/les-nouvelles-dynamiques-du-tourisme-dans-le-monde/etudes-de-cas/floribec</link>
-      <description>[OpenEdition - Géoconfluences] Depuis sa réélection, Donald Trump a multiplié les provocations à l’égard de son voisin et allié le Canada. Guerre douanière et visées impérialistes sont vécues comme des insultes, à laquelle les Canadiens répliquent par la fermeté et une riposte douanière proportionnée. Les Canadiens, eux, commencent à boycotter les États-Unis comme destination touristique. Cette étude de cas s’intéresse particulièrement à la communauté ethnotouristique des Québécois du Grand Miami, surnommée Floribec. Son décl</description>
-      <category>OpenEdition - Géoconfluences</category>
-      <guid isPermaLink="false">dae83df604636187a747a0e3f7b7a035e1eee8e4</guid>
-      <pubDate>Thu, 19 Nov 2026 09:10:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Les enjeux du paysage : cadre de vie, environnement et patrimoine »</title>
-      <link>https://geoconfluences.ens-lyon.fr/actualites/ageoda/les-enjeux-du-paysage-cadre-de-vie-environnement-et-patrimoine-2</link>
-      <description>[OpenEdition - Géoconfluences] Café géo</description>
-      <category>OpenEdition - Géoconfluences</category>
-      <guid isPermaLink="false">30808a67581cbf220f86bbdaa6fed8c07b8e6518</guid>
-      <pubDate>Thu, 19 Nov 2026 08:06:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Festival international de géographie 2027 — 38e édition</title>
-      <link>https://geoconfluences.ens-lyon.fr/actualites/ageoda/festival-international-de-geographie-2027-2014-38e-edition</link>
-      <description>[OpenEdition - Géoconfluences] Festival</description>
-      <category>OpenEdition - Géoconfluences</category>
-      <guid isPermaLink="false">f972cb26b489ee0b14e740d39299d7ce49611ccf</guid>
-      <pubDate>Thu, 19 Nov 2026 08:01:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Le Printemps des cartes</title>
-      <link>https://geoconfluences.ens-lyon.fr/actualites/ageoda/le-printemps-des-cartes</link>
-      <description>[OpenEdition - Géoconfluences] Festival</description>
-      <category>OpenEdition - Géoconfluences</category>
-      <guid isPermaLink="false">4048f3642546b030ea46e2e34b5e5088a01eca25</guid>
-      <pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Nuit de la géographie</title>
-      <link>https://geoconfluences.ens-lyon.fr/actualites/ageoda/nuit-de-la-geographie-1</link>
-      <description>[OpenEdition - Géoconfluences] Évènement</description>
-      <category>OpenEdition - Géoconfluences</category>
-      <guid isPermaLink="false">eec4299a19ab516c7af6a8f849da6214a60bf1b0</guid>
-      <pubDate>Thu, 19 Nov 2026 07:54:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Études de cas</title>
-      <link>https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/les-nouvelles-dynamiques-du-tourisme-dans-le-monde/etudes-de-cas</link>
-      <description>[OpenEdition - Géoconfluences]</description>
-      <category>OpenEdition - Géoconfluences</category>
-      <guid isPermaLink="false">3ad3b4d2a2aa24d25c2fdda13d301a864b42fba1</guid>
-      <pubDate>Wed, 18 Nov 2026 13:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Le différend frontalier entre Canada et France au large de Saint-Pierre-et-Miquelon</title>
-      <link>https://geoconfluences.ens-lyon.fr/informations-scientifiques/dossiers-thematiques/la-frontiere-discontinuites-et-dynamiques/articles-scientifiques/le-differend-frontalier-entre-canada-et-france-saint-pierre-et-miquelon</link>
-      <description>[OpenEdition - Géoconfluences] Saint-Pierre-et-Miquelon, seule collectivité française d'Amérique du Nord, a longtemps tiré l'essentiel de ses revenus de la pêche. Après la découverte d'hydrocarbures au large de Terre-Neuve, la perspective d'une économie extractive a pu être envisagée. Elle se heurterait aux engagements climatiques de la France et à un autre obstacle : la négociation des limites maritimes entre le Canada et la France fait l'objet d'un différend frontalier qui n'est pas réglé à ce jour.</description>
-      <category>OpenEdition - Géoconfluences</category>
-      <guid isPermaLink="false">fb0c83d1cf06c5b4f0e78abd2d094b311bfe8c86</guid>
-      <pubDate>Wed, 18 Nov 2026 08:15:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mobilisations lycéennes : comment l’IA peut nous aider à archiver et à classer les pancartes des manifestants</title>
-      <link>https://theconversation.com/mobilisations-lyceennes-comment-lia-peut-nous-aider-a-archiver-et-a-classer-les-pancartes-des-manifestants-296073</link>
-      <description>[The Conversation FR - Éducation] Collecter les pancartes, classer les slogans, archiver les messages : récit d'une expérimentation menée avec l'aide de l'IA autour de la mobilisation des lycéens.</description>
-      <category>The Conversation FR - Éducation</category>
-      <guid isPermaLink="false">bae546b80a3228ad04b61eef84f53e4678738618</guid>
-      <pubDate>Mon, 30 Nov 2026 15:02:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Noël : Les catalogues de jouets font-ils encore rêver les enfants ?</title>
-      <link>https://theconversation.com/noel-les-catalogues-de-jouets-font-ils-encore-rever-les-enfants-297695</link>
-      <description>[The Conversation FR - Éducation] Nés avec les grands magasins, les catalogues de jouets nourrissent le rituel de la liste au Père Noël, interrogeant notre rapport à l’enfance et les stéréotypes de genre.</description>
-      <category>The Conversation FR - Éducation</category>
-      <guid isPermaLink="false">c86059d6b57ed4ec3dd52f225c44149bb2ccc2f1</guid>
-      <pubDate>Mon, 30 Nov 2026 15:02:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>En Thaïlande, la régulation des data centers arrive après leur implantation</title>
-      <link>https://theconversation.com/en-tha-lande-la-regulation-des-data-centers-arrive-apres-leur-implantation-295998</link>
-      <description>[The Conversation FR - International] La Thaïlande attire les géants du numérique, mais l’essor des data centers à Bangkok révèle les failles d’une politique qui a privilégié l’investissement à la régulation.</description>
-      <category>The Conversation FR - International</category>
-      <guid isPermaLink="false">1b02d2fbb66fa150dd89f0fb8baa6a30046e9167</guid>
-      <pubDate>Mon, 30 Nov 2026 15:03:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Et si la France prenait exemple sur la Corée du Sud pour accompagner l’ESS ?</title>
-      <link>https://theconversation.com/et-si-la-france-prenait-exemple-sur-la-coree-du-sud-pour-accompagner-less-296864</link>
-      <description>[The Conversation FR - International] En seulement vingt&amp;nbsp;ans, le Pays du matin calme est devenu une figure de proue de l’ESS grâce à un modèle unique.</description>
-      <category>The Conversation FR - International</category>
-      <guid isPermaLink="false">7542d2665c3b350edda9b3886d4b59e09f1f2588</guid>
-      <pubDate>Mon, 30 Nov 2026 10:21:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>La montée des extrêmes a allongé de moitié la formation des gouvernements en Europe de l’Ouest</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/30/la-montee-des-extremes-a-allonge-de-moitie-la-formation-des-gouvernements-en-europe-de-louest/</link>
-      <description>[Le Grand Continent] Une coalition entre le PP et Vox pourrait sortir l’Espagne de la paralysie législative, mais l'expérience européenne invite à la prudence L’article La montée des extrêmes a allongé de moitié la formation des gouvernements en Europe de l&amp;rsquo;Ouest est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">79aa40f354f14cfd717d488287ff613de98b9b90</guid>
-      <pubDate>Mon, 30 Nov 2026 20:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Les 17 livres qui sortent en décembre pour penser le monde qui vient</title>
-      <link>https://legrandcontinent.eu/fr/2026/11/30/les-17-livres-qui-sortent-en-decembre-pour-penser-le-monde-qui-vient/</link>
-      <description>[Le Grand Continent] De la Rome antique à l'IA, des parutions en sciences humaines et sociales pour déchiffrer les signes du temps L’article Les 17 livres qui sortent en décembre pour penser le monde qui vient est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">f1d98c30cec8392fdbe43887de84801272dd5763</guid>
-      <pubDate>Mon, 30 Nov 2026 20:28:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
