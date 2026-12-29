@@ -6,7 +6,127 @@
     <atom:link href="https://loicschreiber.github.io/veille/veille.xml" rel="self" type="application/rss+xml"/>
     <description>Flux agrégé de 6 sources de veille.</description>
     <language>fr</language>
-    <lastBuildDate>Mon, 28 Dec 2026 19:43:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 16:55:00 +0000</lastBuildDate>
+    <item>
+      <title>Chagall et le cirque : derrière les couleurs vives, une histoire de deuil et d'exil</title>
+      <link>https://theconversation.com/chagall-et-le-cirque-derriere-les-couleurs-vives-une-histoire-de-deuil-et-dexil-298918</link>
+      <description>[The Conversation FR - Histoire] Les personnages oniriques de Chagall, appartenant souvent à l'univers du cirque symbolisaient à ses yeux la mémoire et l'exil.</description>
+      <category>The Conversation FR - Histoire</category>
+      <guid isPermaLink="false">3feb5dda932e94f80984e2c51ec73e2085dbf097</guid>
+      <pubDate>Tue, 29 Dec 2026 15:19:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Comment un anticapitaliste atteint de nanisme et vivant dans une grotte a aidé à rejeter l’esclavage aux États-Unis</title>
+      <link>https://theconversation.com/comment-un-anticapitaliste-atteint-de-nanisme-et-vivant-dans-une-grotte-a-aide-a-rejeter-lesclavage-aux-etats-unis-299022</link>
+      <description>[The Conversation FR - Histoire] Aux États-Unis, Benjamin Lay, quaker atteint de nanisme vivait dans une grotte près de Philadelphie et boycottait les produits du travail servile. Deux siècles après sa mort, les quakers le réhabilitent.</description>
+      <category>The Conversation FR - Histoire</category>
+      <guid isPermaLink="false">6b69a2385cb60f58efcc94182fd48a6b8ef7a6c1</guid>
+      <pubDate>Tue, 29 Dec 2026 09:51:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pourquoi le loup-garou du Moyen Âge, victime digne de pitié, est devenu un tueur au service du diable</title>
+      <link>https://theconversation.com/pourquoi-le-loup-garou-du-moyen-age-victime-digne-de-pitie-est-devenu-un-tueur-au-service-du-diable-295674</link>
+      <description>[The Conversation FR - Histoire] Le film « Werwulf », de Robert Eggers, se déroule dans l’Angleterre de 1305, où rôdaient encore des loups. L’histoire réelle montre comment le loup-garou, victime à plaindre au Moyen Âge, est devenu un tueur diabolique.</description>
+      <category>The Conversation FR - Histoire</category>
+      <guid isPermaLink="false">1a46caa023a43b605d4126453e9bc8fefdd37f9e</guid>
+      <pubDate>Tue, 29 Dec 2026 09:50:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Lu You, le lettré chinois du XIIe siècle qui interrogeait la vie intérieure de son chat</title>
+      <link>https://theconversation.com/lu-you-le-lettre-chinois-du-xiie-siecle-qui-interrogeait-la-vie-interieure-de-son-chat-297921</link>
+      <description>[The Conversation FR - Histoire] Au XIIe siècle, en Chine, le poète Lu You adresse des poèmes à son chat. Ces vers révèlent une compréhension très actuelle du lien entre humains et animaux.</description>
+      <category>The Conversation FR - Histoire</category>
+      <guid isPermaLink="false">64a6ee8973b4fcb1138a2165371383d7276f3c0a</guid>
+      <pubDate>Tue, 29 Dec 2026 09:47:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Universités contre riverains : de l’Oxford médiéval à Columbia, une querelle séculaire</title>
+      <link>https://theconversation.com/universites-contre-riverains-de-loxford-medieval-a-columbia-une-querelle-seculaire-297885</link>
+      <description>[The Conversation FR - Histoire] À New York, l’université Columbia garde son campus fermé à ses voisins depuis 2024. Ce conflit entre ville et université s’inscrit dans une histoire qui remonte à l’Europe médiévale…</description>
+      <category>The Conversation FR - Histoire</category>
+      <guid isPermaLink="false">4f51db25ee8d9c352e555ce39022abe46cc6175e</guid>
+      <pubDate>Tue, 29 Dec 2026 09:47:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Comment un millionnaire oublié de l’« Âge doré » a-t-il fait reculer la mortalité infantile aux États-Unis ?</title>
+      <link>https://theconversation.com/comment-un-millionnaire-oublie-de-l-age-dore-a-t-il-fait-reculer-la-mortalite-infantile-aux-etats-unis-298033</link>
+      <description>[The Conversation FR - Histoire] À New&amp;nbsp;York, au début des années&amp;nbsp;1890, le lait cru faisait chaque année des milliers de victimes parmi les jeunes enfants. Nathan&amp;nbsp;Straus, magnat du commerce, répandit la pasteurisation en vendant du lait sain à bas prix.</description>
+      <category>The Conversation FR - Histoire</category>
+      <guid isPermaLink="false">f25367be756f47754d0bf77ff7da99dcf5e09462</guid>
+      <pubDate>Tue, 29 Dec 2026 09:46:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>L’histoire secrète des îles stratégiques que Donald Trump refuse d’abandonner</title>
+      <link>https://theconversation.com/lhistoire-secrete-des-iles-strategiques-que-donald-trump-refuse-dabandonner-299024</link>
+      <description>[The Conversation FR - Histoire] Au centre de l’océan Indien, l’archipel des Chagos abrite la base de Diego Garcia, pièce maîtresse de la stratégie états-unienne. Son avenir reste incertain.</description>
+      <category>The Conversation FR - Histoire</category>
+      <guid isPermaLink="false">db40c01502ea0a6089e87d6f0e746893aaaf1b7b</guid>
+      <pubDate>Tue, 29 Dec 2026 09:46:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Comment la démonologie médiévale a inventé les pratiques de conversion</title>
+      <link>https://theconversation.com/comment-la-demonologie-medievale-a-invente-les-pratiques-de-conversion-298941</link>
+      <description>[The Conversation FR - Histoire] Au XIᵉ siècle, en Italie, le cardinal Pierre Damien prescrit d’imaginer des cadavres pour « guérir » l’attirance entre hommes, qu’il attribuait aux démons. Cette technique fonde des pratiques de conversion toujours en usage.</description>
+      <category>The Conversation FR - Histoire</category>
+      <guid isPermaLink="false">5d417c0851f8275c01e69af5d6a1c8517bb9bd42</guid>
+      <pubDate>Tue, 29 Dec 2026 09:46:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Quiz - Truffe : que savez-vous de son histoire sensorielle à l’époque moderne ?</title>
+      <link>https://theconversation.com/quiz-truffe-que-savez-vous-de-son-histoire-sensorielle-a-lepoque-moderne-299668</link>
+      <description>[The Conversation FR - Histoire] Quiz - Aux XVIᵉ et XVIIᵉ siècles, la truffe sort de terre pour devenir un sujet d’étude et un mets recherché, dont les savants ne s’accordent pas toujours à vanter le goût.</description>
+      <category>The Conversation FR - Histoire</category>
+      <guid isPermaLink="false">cbfcd971963b2cdca2f6d55733eac893be759029</guid>
+      <pubDate>Tue, 29 Dec 2026 09:40:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Poutine pourrait-il frapper un pays de l’OTAN d’ici à 2030 ?</title>
+      <link>https://theconversation.com/poutine-pourrait-il-frapper-un-pays-de-lotan-dici-a-2030-299458</link>
+      <description>[The Conversation FR - International] Une attaque russe contre un pays de l’OTAN reste peu probable, mais les divisions entre alliés et les incertitudes sur la réaction américaine pourraient fragiliser la dissuasion.</description>
+      <category>The Conversation FR - International</category>
+      <guid isPermaLink="false">2e93aff8aaa8ca66d35dd65074778c97c5f6a7de</guid>
+      <pubDate>Tue, 29 Dec 2026 15:22:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>L’ONU prépare une convention historique pour une fiscalité mondiale plus juste</title>
+      <link>https://theconversation.com/lonu-prepare-une-convention-historique-pour-une-fiscalite-mondiale-plus-juste-298177</link>
+      <description>[The Conversation FR - International] L’ONU veut instaurer une fiscalité mondiale plus juste pour lutter contre l’évasion fiscale des multinationales et des grandes fortunes.</description>
+      <category>The Conversation FR - International</category>
+      <guid isPermaLink="false">63b7db98a9e4b1fc19a659eeec190948c785d3f9</guid>
+      <pubDate>Tue, 29 Dec 2026 15:22:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Une majorité d’Américains s’oppose aux frappes de Trump contre Cuba</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/29/une-majorite-damericains-soppose-aux-frappes-de-trump-contre-cuba/</link>
+      <description>[Le Grand Continent] La nouvelle guerre de Trump pourrait devenir politiquement toxique pour Rubio et Vance L’article Une majorité d’Américains s’oppose aux frappes de Trump contre Cuba est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">05d6c0d92d56996bc64a3a6df156dfb73cbc664a</guid>
+      <pubDate>Tue, 29 Dec 2026 14:47:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cuba : cartographie exclusive des réactions internationales aux frappes de Trump</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/29/cuba-cartographie-exclusive-des-reactions-internationales-aux-frappes-de-trump/</link>
+      <description>[Le Grand Continent] Seuls trois pays soutiennent l'opération américaine L’article Cuba&amp;#160;: cartographie exclusive des réactions internationales aux frappes de Trump est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">6bd4e5dd42ef22d90f496efe2466d741d3dfa5d7</guid>
+      <pubDate>Tue, 29 Dec 2026 11:46:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pourquoi la politique est-elle malade du passé ?</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/29/pourquoi-la-politique-est-elle-malade-du-passe/</link>
+      <description>[Le Grand Continent] Comment le désir d’un monde perdu est devenu une force politique réactionnaire L’article Pourquoi la politique est-elle malade du passé&amp;#160;? est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">c2fed03d0d5b0347d4915176fa7cf522040c07fa</guid>
+      <pubDate>Tue, 29 Dec 2026 05:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Après les frappes sur Cuba, les États-Unis de Trump se retrouvent presque seuls au monde</title>
+      <link>https://legrandcontinent.eu/fr/2026/12/28/apres-les-frappes-sur-cuba-les-etats-unis-de-trump-se-retrouvent-presque-seuls-au-monde/</link>
+      <description>[Le Grand Continent] Les cartes et les données de la dislocation extrême des alliances américaines L’article Après les frappes sur Cuba, les États-Unis de Trump se retrouvent presque seuls au monde est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">3d38d9b47a8d2255cb535b1c7d9e74d14f22204c</guid>
+      <pubDate>Mon, 28 Dec 2026 21:24:00 +0000</pubDate>
+    </item>
     <item>
       <title>Le roi Eadwig, une mère et sa fille au banquet de son couronnement : l’histoire d’un scandale sexuel médiéval</title>
       <link>https://theconversation.com/le-roi-eadwig-une-mere-et-sa-fille-au-banquet-de-son-couronnement-lhistoire-dun-scandale-sexuel-medieval-298757</link>
@@ -1486,126 +1606,6 @@
       <category>Le Grand Continent</category>
       <guid isPermaLink="false">95750742cec1c4545f14239061394b8ee8feb709</guid>
       <pubDate>Thu, 03 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Xi verrouille le Parti avant de briguer un quatrième mandat</title>
-      <link>https://legrandcontinent.eu/fr/2026/12/02/xi-verrouille-le-parti-avant-de-briguer-un-quatrieme-mandat/</link>
-      <description>[Le Grand Continent] Plus de 100 hauts responsables du PCC ont été sanctionnés depuis janvier L’article Xi verrouille le Parti avant de briguer un quatrième mandat est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">21af85d722d83ee20b7f16b60c5e60b414924581</guid>
-      <pubDate>Wed, 02 Dec 2026 18:09:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>En Asie centrale, les sanctions contre la Russie transforment l’économie</title>
-      <link>https://legrandcontinent.eu/fr/2026/12/02/en-asie-centrale-les-sanctions-contre-la-russie-transforment-leconomie/</link>
-      <description>[Le Grand Continent] En dollars, le PIB du Kirghizistan a plus que doublé depuis le début de la guerre L’article En Asie centrale, les sanctions contre la Russie transforment l’économie est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">244462b466840710513fd5e0f50ea4fce86af90d</guid>
-      <pubDate>Wed, 02 Dec 2026 14:44:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Le prix caché de l’annulation de la dette européenne</title>
-      <link>https://legrandcontinent.eu/fr/2026/12/02/le-prix-cache-de-lannulation-de-la-dette-europeenne/</link>
-      <description>[Le Grand Continent] Pourquoi il faut préserver l’indépendance de la BCE L’article Le prix caché de l’annulation de la dette européenne est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">bbc41e2203a36f24d3420bd4e960d35059f5b81f</guid>
-      <pubDate>Wed, 02 Dec 2026 14:34:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Comment l’Allemagne a basculé dans la dictature : l’année 1933 disséquée par l’historien Johann Chapoutot</title>
-      <link>https://theconversation.com/comment-lallemagne-a-bascule-dans-la-dictature-lannee-1933-dissequee-par-lhistorien-johann-chapoutot-294104</link>
-      <description>[The Conversation FR - Histoire] L’historien Johann Chapoutot analyse l’année&amp;nbsp;1933, lorsque la démocratie allemande bascule dans la dictature en quelques mois. Des comparaisons sont-elles pertinentes avec notre époque&amp;nbsp;?</description>
-      <category>The Conversation FR - Histoire</category>
-      <guid isPermaLink="false">24e8bd90a81b12b63781a94f7e1b398a0b6c04d7</guid>
-      <pubDate>Tue, 01 Dec 2026 14:50:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Quiz Histoire - Pain, fromage et sauce de poisson : que savez-vous du régime méditerranéen antique ?</title>
-      <link>https://theconversation.com/quiz-histoire-pain-fromage-et-sauce-de-poisson-que-savez-vous-du-regime-mediterraneen-antique-298022</link>
-      <description>[The Conversation FR - Histoire] Quiz - Derrière l’image moderne de l’huile d’olive et du poisson grillé, l’assiette des Grecs et des Romains reposait d’abord sur des montagnes de pain et de céréales.</description>
-      <category>The Conversation FR - Histoire</category>
-      <guid isPermaLink="false">92b49164db4e7705d1f09a8ef99e8c3f0d671280</guid>
-      <pubDate>Tue, 01 Dec 2026 09:51:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Régime méditerranéen : les Anciens vivaient surtout de pain, pas d’huile d’olive</title>
-      <link>https://theconversation.com/regime-mediterraneen-les-anciens-vivaient-surtout-de-pain-pas-dhuile-dolive-297926</link>
-      <description>[The Conversation FR - Histoire] Dans l’Antiquité méditerranéenne, le pain fournissait l’essentiel des calories. Le régime méditerranéen contemporain, qui met en avant l’huile d’olive et le poisson grillé, est une reconstruction sélective.</description>
-      <category>The Conversation FR - Histoire</category>
-      <guid isPermaLink="false">a529962534101909326724262178e88e8459c4f6</guid>
-      <pubDate>Tue, 01 Dec 2026 09:41:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Filles littéraires, garçons scientifiques : Ces stéréotypes génèrent-ils des discriminations dans les évaluations ?</title>
-      <link>https://theconversation.com/filles-litteraires-garcons-scientifiques-ces-stereotypes-generent-ils-des-discriminations-dans-les-evaluations-297556</link>
-      <description>[The Conversation FR - Éducation] Les stéréotypes de genre sont répandus dans la communauté éducative. Mais conduisent-ils à des discriminations dans l’évaluation des élèves&amp;nbsp;?</description>
-      <category>The Conversation FR - Éducation</category>
-      <guid isPermaLink="false">93b05d11ad60f6259159b20500501820a2d6898c</guid>
-      <pubDate>Tue, 01 Dec 2026 14:49:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ce que le virage politique espagnol signifie pour Vox… et pour l’ensemble de l’extrême droite européenne</title>
-      <link>https://theconversation.com/ce-que-le-virage-politique-espagnol-signifie-pour-vox-et-pour-lensemble-de-lextreme-droite-europeenne-298015</link>
-      <description>[The Conversation FR - International] Le PP, parti de droite traditionnelle, l’a emporté, mais Vox (extrême droite) s’impose comme un partenaire incontournable.</description>
-      <category>The Conversation FR - International</category>
-      <guid isPermaLink="false">6fa254a543bd58cf457b85eef660130df1e5c6e1</guid>
-      <pubDate>Tue, 01 Dec 2026 14:49:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>La Terre vient de battre un inquiétant record de température</title>
-      <link>https://legrandcontinent.eu/fr/2026/12/02/la-terre-vient-de-battre-un-inquietant-record-de-temperature/</link>
-      <description>[Le Grand Continent] Du 19 au 29 novembre, la température mondiale s'est située à plus de 2 °C au-dessus du niveau préindustriel L’article La Terre vient de battre un inquiétant record de température est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">f12bc59e94186119a26a0483c5025b14d4b5520d</guid>
-      <pubDate>Wed, 02 Dec 2026 05:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Le populisme IA et la spirale hyperautoritaire</title>
-      <link>https://legrandcontinent.eu/fr/2026/12/02/le-populisme-ia-et-la-spirale-hyperautoritaire/</link>
-      <description>[Le Grand Continent] La colère contre l’intelligence artificielle pourrait porter au pouvoir ceux qui en feraient l’instrument de domination absolue L’article Le populisme IA et la spirale hyperautoritaire est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">0e91931565e7cd0dbf7bbf3ef4df25e1ccc7c04c</guid>
-      <pubDate>Wed, 02 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Anthropic a-t-il déchiffré la cryptographie post-quantique ?</title>
-      <link>https://legrandcontinent.eu/fr/2026/12/01/anthropic-a-t-il-dechiffre-la-cryptographie-post-quantique/</link>
-      <description>[Le Grand Continent] Les dernières découvertes du laboratoire pourraient fragiliser les fondations des standards ML-KEM et ML-DSA L’article Anthropic a-t-il déchiffré la cryptographie post-quantique&amp;#160;? est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">d94ab288dad4267eed7f97c842577c3ac240ac0a</guid>
-      <pubDate>Tue, 01 Dec 2026 18:46:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>La géopolitique s’est imposée comme la principale préoccupation commune aux Européens</title>
-      <link>https://legrandcontinent.eu/fr/2026/12/01/la-geopolitique-sest-imposee-comme-la-principale-preoccupation-commune-aux-europeens/</link>
-      <description>[Le Grand Continent] Après l'économie et l'immigration, les guerres et la situation internationale dominent désormais les inquiétudes dans l'Union L’article La géopolitique s’est imposée comme la principale préoccupation commune aux Européens est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">eef5d92c8942485fc9046a16a1e0b6f0f0437a1c</guid>
-      <pubDate>Tue, 01 Dec 2026 16:01:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Lavrov veut retourner l’Europe contre elle-même</title>
-      <link>https://legrandcontinent.eu/fr/2026/12/01/lavrov-veut-retourner-leurope-contre-elle-meme/</link>
-      <description>[Le Grand Continent] Le ministre ministre russe des Affaires étrangères vient de livrer un bréviaire aux poutinistes en Europe L’article Lavrov veut retourner l’Europe contre elle-même est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">5a3f960023e4d4ca9d9db4475ed11c8d3bc6aff6</guid>
-      <pubDate>Tue, 01 Dec 2026 14:42:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Après plusieurs attaques attribuées à Moscou, l’Estonie ferme sa frontière avec la Russie</title>
-      <link>https://legrandcontinent.eu/fr/2026/12/01/apres-plusieurs-attaques-attribuees-a-moscou-lestonie-ferme-sa-frontiere-avec-la-russie/</link>
-      <description>[Le Grand Continent] Narva était l'un des derniers points de passage entre l'Union et la Russie L’article Après plusieurs attaques attribuées à Moscou, l’Estonie ferme sa frontière avec la Russie est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">b7db3ad48cca2db7703d598481be8b7a6118305a</guid>
-      <pubDate>Tue, 01 Dec 2026 05:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>La fin de l’Occident est une chance pour l’Europe</title>
-      <link>https://legrandcontinent.eu/fr/2026/12/01/la-fin-de-loccident-est-une-chance-pour-leurope/</link>
-      <description>[Le Grand Continent] Pour renouer avec la puissance, il faut méditer une grande leçon chinoise L’article La fin de l’Occident est une chance pour l’Europe est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">4ac7e9005b9dc4fac3a4e90cf6773e36af1172f9</guid>
-      <pubDate>Tue, 01 Dec 2026 05:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
