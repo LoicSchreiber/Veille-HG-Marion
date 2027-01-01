@@ -6,7 +6,55 @@
     <atom:link href="https://loicschreiber.github.io/veille/veille.xml" rel="self" type="application/rss+xml"/>
     <description>Flux agrégé de 6 sources de veille.</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 31 Dec 2026 16:57:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 17:04:00 +0000</lastBuildDate>
+    <item>
+      <title>L’histoire méconnue de la guerre bactériologique contre les lapins d’Australie, qui s’est retournée contre la France</title>
+      <link>https://theconversation.com/lhistoire-meconnue-de-la-guerre-bacteriologique-contre-les-lapins-daustralie-qui-sest-retournee-contre-la-france-299685</link>
+      <description>[The Conversation FR - Histoire] La myxomatose a décimé les lapins sauvages d’Australie. Mais elle a entraîné de nombreuses conséquences imprévues pour la nature et pour les humains.</description>
+      <category>The Conversation FR - Histoire</category>
+      <guid isPermaLink="false">3ba7633b71f2836bbbda9d2e88a5f57d512b459f</guid>
+      <pubDate>Fri, 01 Jan 2027 12:39:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>10 000 mercenaires grecs perdus au cœur de l’Empire perse : le récit de Xénophon cartographié</title>
+      <link>https://theconversation.com/10-000-mercenaires-grecs-perdus-au-coeur-de-lempire-perse-le-recit-de-xenophon-cartographie-299640</link>
+      <description>[The Conversation FR - Histoire] L’Anabase de Xénophon est l’un des premiers journaux de guerre jamais écrits, mais, étonnamment, cette histoire épique n’a jamais été portée au grand écran.</description>
+      <category>The Conversation FR - Histoire</category>
+      <guid isPermaLink="false">1b0e73e626661bd2417a569822735bc7068959cc</guid>
+      <pubDate>Fri, 01 Jan 2027 12:39:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Il y a 100 000 ans, des humains gagnaient l’Arabie, avant de s’y éteindre</title>
+      <link>https://theconversation.com/il-y-a-100-000-ans-des-humains-gagnaient-larabie-avant-de-sy-eteindre-299642</link>
+      <description>[The Conversation FR - Histoire] Une étude révèle qu’il y a environ 110 000 ans, des groupes d’Homo sapiens avaient déjà quitté l’Afrique pour gagner l’Arabie. Mais le changement climatique aurait condamné ces premières populations à disparaître…</description>
+      <category>The Conversation FR - Histoire</category>
+      <guid isPermaLink="false">ee73f0357901516c2879023d8abe7706cda7d285</guid>
+      <pubDate>Fri, 01 Jan 2027 12:38:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>En 2027, plus d’un électeur européen sur deux est appelé aux urnes</title>
+      <link>https://legrandcontinent.eu/fr/2027/01/01/en-2027-plus-dun-electeur-europeen-sur-deux-est-appele-aux-urnes/</link>
+      <description>[Le Grand Continent] Des Länder allemands ciblés par l'extrême droite aux grandes élections en France, Italie et Pologne, 2027 sera-t-elle l’année d’un changement de régime en Europe&amp;#160;? L’article En 2027, plus d’un électeur européen sur deux est appelé aux urnes est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">22867d91f29c4de9ea30061ca3a6534304d7c177</guid>
+      <pubDate>Fri, 01 Jan 2027 14:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>L’indispensable calendrier géopolitique 2027</title>
+      <link>https://legrandcontinent.eu/fr/2027/01/01/lindispensable-calendrier-geopolitique-2027/</link>
+      <description>[Le Grand Continent] De la COP32 à Addis-Abeba au XXIe Congrès du Parti communiste chinois, toutes les grandes échéances connues pour anticiper la reconfiguration du monde en 2027 L’article L&amp;rsquo;indispensable calendrier géopolitique 2027 est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">cc7f5b54e437351f0026c5e36763c9e6e3d42007</guid>
+      <pubDate>Fri, 01 Jan 2027 12:11:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Les neuf grandes énigmes que la science pourrait résoudre en 2027</title>
+      <link>https://legrandcontinent.eu/fr/2027/01/01/les-neuf-grandes-enigmes-pour-la-science-en-2027/</link>
+      <description>[Le Grand Continent] Les réponses du dernier prix Nobel de physique et de huit figures clefs de la recherche mondiale L’article Les neuf grandes énigmes que la science pourrait résoudre en 2027 est apparu en premier sur Le Grand Continent .</description>
+      <category>Le Grand Continent</category>
+      <guid isPermaLink="false">bbad8f6865b392b51e1689175818089892d8884e</guid>
+      <pubDate>Fri, 01 Jan 2027 10:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>L’ère de la singularité logicielle est arrivée</title>
       <link>https://legrandcontinent.eu/fr/2026/12/31/lere-de-la-singularite-logicielle-est-arrivee/</link>
@@ -1558,54 +1606,6 @@
       <category>The Conversation FR - International</category>
       <guid isPermaLink="false">16ddbae0055c1b470661ada5360402993b867050</guid>
       <pubDate>Sat, 05 Dec 2026 08:40:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Dans la tête de l’économiste de la révolution Milei</title>
-      <link>https://legrandcontinent.eu/fr/2026/12/05/dans-la-tete-de-leconomiste-de-la-revolution-milei/</link>
-      <description>[Le Grand Continent] Entretien fleuve avec le ministre argentin de la Dérégulation et de la Transformation de l’État L’article Dans la tête de l’économiste de la révolution Milei est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">313e398ad272c0c2a143a6bea9eb48c70a19b048</guid>
-      <pubDate>Sat, 05 Dec 2026 14:16:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Les électorats de Marine Le Pen et de Giorgia Meloni ont plus de divergences que de points communs</title>
-      <link>https://legrandcontinent.eu/fr/2026/12/05/les-electorats-de-marine-le-pen-et-de-giorgia-meloni-ont-plus-de-divergences-que-de-points-communs/</link>
-      <description>[Le Grand Continent] Le grand contexte de la rencontre d’Atreju, à partir de données Cluster 17 exclusives L’article Les électorats de Marine Le Pen et de Giorgia Meloni ont plus de divergences que de points communs est apparu en premier sur Le Grand Continent .</description>
-      <category>Le Grand Continent</category>
-      <guid isPermaLink="false">766d1afa820a8816f7c4027f481620590417e3a7</guid>
-      <pubDate>Sat, 05 Dec 2026 05:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Égypte ancienne : il y a plus de 3 000 ans, les ouvriers des tombes des pharaons se mettaient en grève</title>
-      <link>https://theconversation.com/egypte-ancienne-il-y-a-plus-de-3-000-ans-les-ouvriers-des-tombes-des-pharaons-se-mettaient-en-greve-297252</link>
-      <description>[The Conversation FR - Histoire] Il y a plus de 3 000 ans, près de l’actuelle Louxor, les artisans qui bâtissaient les tombes royales égyptiennes se sont mis en grève. Une des plus anciennes protestations ouvrières connues.</description>
-      <category>The Conversation FR - Histoire</category>
-      <guid isPermaLink="false">740af9cc7338b4668ca267ea98373100f68b386a</guid>
-      <pubDate>Thu, 03 Dec 2026 17:41:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Les 50 ans de la fondation du RPR : Une machine électorale créée par Chirac, une marque aujourd’hui convoitée par le Rassemblement national</title>
-      <link>https://theconversation.com/les-50-ans-de-la-fondation-du-rpr-une-machine-electorale-creee-par-chirac-une-marque-aujourdhui-convoitee-par-le-rassemblement-national-297884</link>
-      <description>[The Conversation FR - Histoire] Il y a cinquante&amp;nbsp;ans, Jacques Chirac créait le RPR. Si le parti gaulliste avait construit sa position vis-à-vis du Front national autour du «&amp;nbsp;cordon sanitaire&amp;nbsp;», le Rassemblement national convoite aujourd’hui sa marque.</description>
-      <category>The Conversation FR - Histoire</category>
-      <guid isPermaLink="false">6e575432102c8a0b0989e8ece099e0e3a2638838</guid>
-      <pubDate>Thu, 03 Dec 2026 15:56:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Accompagner les usages des IA génératives, est-ce vraiment formateur ?</title>
-      <link>https://theconversation.com/accompagner-les-usages-des-ia-generatives-est-ce-vraiment-formateur-283160</link>
-      <description>[The Conversation FR - Éducation] L’université doit-elle se mettre au service des usages prescrits par l’industrie des IAG ou bien former à penser la place de la technique dans le travail&amp;nbsp;?</description>
-      <category>The Conversation FR - Éducation</category>
-      <guid isPermaLink="false">d541c745987ca00d5093288bff5e72d6384cb420</guid>
-      <pubDate>Thu, 03 Dec 2026 15:55:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AUKUS : pourquoi l’Australie doute d’un accord qu’elle a elle-même voulu</title>
-      <link>https://theconversation.com/aukus-pourquoi-laustralie-doute-dun-accord-quelle-a-elle-meme-voulu-296231</link>
-      <description>[The Conversation FR - International] Cinq&amp;nbsp;ans après l’annonce du pacte AUKUS, les interrogations sur sa mise en œuvre sont plus fortes que jamais en Australie.</description>
-      <category>The Conversation FR - International</category>
-      <guid isPermaLink="false">622182528246ccdb360b4b896587326b37843b53</guid>
-      <pubDate>Thu, 03 Dec 2026 15:56:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
